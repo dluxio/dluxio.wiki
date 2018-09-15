@@ -7,3 +7,5 @@ You can continue to refine your scene in Glitch and post it again in the future.
 Click the Download post to Upload link in the header of the dlux IDE. Change .html to .txt then click the IPFS assets button and upload your_scene.txt and copy the hash.
 
 Now you're ready to return to dlux.io/post to input the VR scene hash.
+
+[Next: Assets](https://github.com/dluxio/dluxio/wiki/Assets)
