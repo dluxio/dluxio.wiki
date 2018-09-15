@@ -6,10 +6,10 @@
   * Preview & Inspector
   * Publish your app
 * Assets
-  > 360 Images
-  > 360 Videos
-  > Traditional Images
-  4. Traditional Videos
+  - 360 Images
+  - 360 Videos
+  - Traditional Images
+  - Traditional Videos
   5. Models & Textures
   6. Music & Sound FX
   7. Environment
