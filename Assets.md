@@ -1,0 +1,1 @@
+Assets are what your scene is built out of. They can take many forms, and we're going to cover the basics of using them on dlux.
