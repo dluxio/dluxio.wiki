@@ -12,4 +12,4 @@ Remix the AR boilerplate here: [https://glitch.com/edit/#!/pollen-gem](https://g
 
 Take take some time to learn about how we've setup the Glitch IDE so you can start creating!
 
-Next: Glitch IDE
+[Next: Glitch IDE](https://github.com/dluxio/dluxio/wiki/Glitch-IDE)
