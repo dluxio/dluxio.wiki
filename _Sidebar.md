@@ -10,7 +10,7 @@
   - [360 Videos](https://github.com/dluxio/dluxio/wiki/360-Videos)
   - [Traditional Images](https://github.com/dluxio/dluxio/wiki/Traditional-Images)
   - [Traditional Videos](https://github.com/dluxio/dluxio/wiki/Traditional-Videos)
-  - Models & Textures
+  - [Models & Textures](https://github.com/dluxio/dluxio/wiki/Models-&-Textures)
   - Music & Sound FX
   - Environment
   - Shape Geometries
