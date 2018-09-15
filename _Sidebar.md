@@ -8,7 +8,7 @@
 * [Assets](https://github.com/dluxio/dluxio/wiki/Assets)
   - [360 Images](https://github.com/dluxio/dluxio/wiki/360-Images)
   - [360 Videos](https://github.com/dluxio/dluxio/wiki/360-Videos)
-  - Traditional Images
+  - [Traditional Images](https://github.com/dluxio/dluxio/wiki/Traditional-Images)
   - Traditional Videos
   - Models & Textures
   - Music & Sound FX
