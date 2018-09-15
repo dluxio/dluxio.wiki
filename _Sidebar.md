@@ -16,8 +16,12 @@
   8. Shape Geometries
   9. Text
 * Player Controls
- 1. Camera Rig
- 2. Control Configuration
- 3. Device Detection
- 4. Touch Controls & Hands
- 5. Gaze Controls & Cursor
+  1. Camera Rig
+  2. Control Configuration
+  3. Device Detection
+  4. Touch Controls & Hands
+  5. Gaze Controls & Cursor
+* Steem Integration
+  1. Login
+  2. Voting
+  3. Wallet
