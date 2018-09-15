@@ -4,7 +4,7 @@
   - [IPFS Storage](https://github.com/dluxio/dluxio/wiki/IPFS-Storage)
   - [Update Your App](https://github.com/dluxio/dluxio/wiki/Update-Your-App)
   - [Preview & Inspector](https://github.com/dluxio/dluxio/wiki/Preview-&-Inspector)
-  - Publish Your App
+  - [Publish Your App](https://github.com/dluxio/dluxio/wiki/Publish-Your-App)
 * Assets
   - 360 Images
   - 360 Videos
