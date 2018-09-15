@@ -3,7 +3,7 @@
   - [Glitch IDE](https://github.com/dluxio/dluxio/wiki/Glitch-IDE)
   - [IPFS Storage](https://github.com/dluxio/dluxio/wiki/IPFS-Storage)
   - [Update Your App](https://github.com/dluxio/dluxio/wiki/Update-Your-App)
-  - Preview & Inspector
+  - [Preview & Inspector](https://github.com/dluxio/dluxio/wiki/Preview-&-Inspector)
   - Publish Your App
 * Assets
   - 360 Images
