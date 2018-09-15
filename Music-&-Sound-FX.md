@@ -1,0 +1,1 @@
+Probably something about adding a hash to the asset manager
