@@ -1,4 +1,4 @@
-* Home
+* [Home](https://github.com/dluxio/dluxio/wiki)
 * Getting Started
   - Glitch IDE
   - IPFS Storage
