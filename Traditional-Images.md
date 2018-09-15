@@ -13,3 +13,5 @@ Ex. scale image_1.6.jpg to 1024x512px
 Upload the photo to globalupload.io and get the hash.
 
 Link the hash in the asset manager.
+
+[Next: Traditional Videos](https://github.com/dluxio/dluxio/wiki/Traditional-Videos)
