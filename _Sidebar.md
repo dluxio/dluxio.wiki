@@ -1,10 +1,10 @@
 * Home
 * Getting Started
   - Glitch IDE
-  - IPFS storage
-  - Update your app
+  - IPFS Storage
+  - Update Your App
   - Preview & Inspector
-  - Publish your app
+  - Publish Your App
 * Assets
   - 360 Images
   - 360 Videos
