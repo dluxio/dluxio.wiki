@@ -11,10 +11,10 @@
   - [Traditional Images](https://github.com/dluxio/dluxio/wiki/Traditional-Images)
   - [Traditional Videos](https://github.com/dluxio/dluxio/wiki/Traditional-Videos)
   - [Models & Textures](https://github.com/dluxio/dluxio/wiki/Models-&-Textures)
-  - Music & Sound FX
-  - Environment
-  - Shape Geometries
-  - Text
+  - [Music & Sound FX](https://github.com/dluxio/dluxio/wiki/Music-&-Sound-FX)
+  - [Environment](https://github.com/dluxio/dluxio/wiki/Environment)
+  - [Shape Geometries](https://github.com/dluxio/dluxio/wiki/Shape-Geometries)
+  - [Text](https://github.com/dluxio/dluxio/wiki/Text)
 * Player Controls
   - Camera Rig
   - Control Configuration
