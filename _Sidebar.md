@@ -1,14 +1,14 @@
 * Home
 * Getting Started
-  1. Glitch IDE
-  2. IPFS storage
-  3. Update your app
-  4. Preview & Inspector
-  5. Publish your app
+  * Glitch IDE
+  * IPFS storage
+  * Update your app
+  * Preview & Inspector
+  * Publish your app
 * Assets
-  1. 360 Images
-  2. 360 Videos
-  3. Traditional Images
+  > 360 Images
+  > 360 Videos
+  > Traditional Images
   4. Traditional Videos
   5. Models & Textures
   6. Music & Sound FX
