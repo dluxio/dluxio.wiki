@@ -15,4 +15,9 @@
   7. Environment
   8. Shape Geometries
   9. Text
-Player Controls
+* Player Controls
+ 1. Camera Rig
+ 2. Control Configuration
+ 3. Device Detection
+ 4. Touch Controls & Hands
+ 5. Gaze Controls & Cursor
