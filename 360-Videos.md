@@ -3,3 +3,5 @@
 360 videos can be uploaded to dlive.io or other services to return a hash.
 
 Link the hash in the asset manager.
+
+[Next: Traditional Images](https://github.com/dluxio/dluxio/wiki/Traditional-Images)
