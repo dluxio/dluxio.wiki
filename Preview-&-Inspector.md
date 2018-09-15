@@ -9,3 +9,5 @@ You can also edit your scene, place objects, rotate them, etc.
 Unfortunately there is no automated way to save these changes, so you must update the code in the left side of the dlux IDE while you use the Inspector on the right side.
 
 Changes between the two sides will not be in sync until you click Update App. This will reload the app, destroying any changes you've made via the Inspector, and loading in any changes you've made via the code panel.
+
+[Next: Publish Your App](https://github.com/dluxio/dluxio/wiki/Publish-Your-App)
