@@ -5,9 +5,9 @@
   - [Update Your App](https://github.com/dluxio/dluxio/wiki/Update-Your-App)
   - [Preview & Inspector](https://github.com/dluxio/dluxio/wiki/Preview-&-Inspector)
   - [Publish Your App](https://github.com/dluxio/dluxio/wiki/Publish-Your-App)
-* Assets
-  - 360 Images
-  - 360 Videos
+* [Assets](https://github.com/dluxio/dluxio/wiki/Assets)
+  - [360 Images](https://github.com/dluxio/dluxio/wiki/360-Images)
+  - [360 Videos](https://github.com/dluxio/dluxio/wiki/360-Videos)
   - Traditional Images
   - Traditional Videos
   - Models & Textures
