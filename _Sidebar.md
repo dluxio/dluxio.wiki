@@ -1,7 +1,7 @@
 * [Home](https://github.com/dluxio/dluxio/wiki)
 * [Getting Started](https://github.com/dluxio/dluxio/wiki/Getting-Started)
   - [Glitch IDE](https://github.com/dluxio/dluxio/wiki/Glitch-IDE)
-  - IPFS Storage
+  - [IPFS Storage](https://github.com/dluxio/dluxio/wiki/IPFS-Storage)
   - Update Your App
   - Preview & Inspector
   - Publish Your App
