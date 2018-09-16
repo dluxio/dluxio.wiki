@@ -5,3 +5,5 @@ On a laptop or desktop we can use WASD or the arrow keys to move the body, and t
 On a mobile device we can use tap to move and magic window to look around. We can also fuse the cursor gaze to trigger movement or other actions.
 
 On a head mounted display (HMD) we can fuse the gaze or use a dedicated remote, or touch controls, by classifying whether the HMD is mobile, GearVR, or touch enabled.
+
+[Controller Configuration](https://github.com/dluxio/dluxio/wiki/Controller-Configuration)
