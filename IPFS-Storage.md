@@ -4,7 +4,7 @@ All assets used to build your experiences get stored on the distributed interpla
 
 1. To access the uploader, click the `IPFS assets` button, then `Sign up`. Create an account before uploading.
 
-> _If you don't see the `IPFS assets` button, click `Show Live`. In the URL bar, add `/build.html` to the path and press Enter to load the dlux IDE._
+> _If you don't see the `IPFS assets` button, click `Show Live`, then in the URL bar, add `/build.html` to the path and press Enter to load the dlux IDE._
 
 2. Once you're logged into your account, drag and drop to upload [images](https://github.com/dluxio/dluxio/wiki/Traditional-Images) (power of 2), [models](https://github.com/dluxio/dluxio/wiki/Models-&-Textures) (obj renamed to txt), and other assets your scene may have.
 
