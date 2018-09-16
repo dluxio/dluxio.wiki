@@ -1,1 +1,1 @@
-Join our Discord server to chat with us: [https://discord.gg/Beeb38j](https://discord.gg/Beeb38j)
+Join our Discord server: [https://discord.gg/Beeb38j](https://discord.gg/Beeb38j)
