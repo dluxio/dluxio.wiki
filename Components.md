@@ -1,0 +1,1 @@
+Components are modular blocks of code
