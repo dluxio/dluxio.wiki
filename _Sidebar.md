@@ -21,7 +21,7 @@
   - [Controller Configuration](https://github.com/dluxio/dluxio/wiki/Controller-Configuration)
   - [Touch Controls & Hands](https://github.com/dluxio/dluxio/wiki/Touch-Controls-&-Hands)
   - [Gaze Controls & Cursor](https://github.com/dluxio/dluxio/wiki/Gaze-Controls-&-Cursor)
-* Steem Integration
-  - Login
-  - Voting
-  - Wallet
+* [Steem Integration](https://github.com/dluxio/dluxio/wiki/Steem-Integration)
+  - [Login](https://github.com/dluxio/dluxio/wiki/Login)
+  - [Voting](https://github.com/dluxio/dluxio/wiki/Voting)
+  - [Wallet](https://github.com/dluxio/dluxio/wiki/Wallet)
