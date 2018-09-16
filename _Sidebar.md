@@ -15,10 +15,10 @@
   - [Environment](https://github.com/dluxio/dluxio/wiki/Environment)
   - [Shape Geometries](https://github.com/dluxio/dluxio/wiki/Shape-Geometries)
   - [Text](https://github.com/dluxio/dluxio/wiki/Text)
-* Components
-  - Device Detection
-  - Camera Rig
-  - Control Configuration
+* [Components](https://github.com/dluxio/dluxio/wiki/Components)
+  - [Device Detection](https://github.com/dluxio/dluxio/wiki/Device-Detection)
+  - [Camera Rig](https://github.com/dluxio/dluxio/wiki/Camera-Rig)
+  - [Controller Configuration](https://github.com/dluxio/dluxio/wiki/Controller-Configuration)
   - Touch Controls & Hands
   - Gaze Controls & Cursor
 * Steem Integration
