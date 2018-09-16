@@ -12,12 +12,14 @@ Once you remix one of our boiler-plate projects on Glitch, take a moment to fami
 
 ![Screen Shot 2018-07-22 at 4.18.40 PM.png](https://ipfs.busy.org/ipfs/QmdhXDrqjg2SWn8y6j7KdRkCq4xbVExJPY7jVY83UpbGbQ)
 
-4. Welcome to the IDE.
+4. Welcome to the IDE. If you'd like you can open your browsers console inspector for even more info.
 
 ![Screen Shot 2018-07-22 at 4.30.18 PM.png](https://ipfs.busy.org/ipfs/QmetjwhEi1tZDA47iQRNZiQmTBtD77wHQxJQ8YokrK8Ldn)
 
   * On the left you have a Glitch instance which is collaborative, auto-saves, and has the ability to rewind your code.
 
   * On the right you have a running version of your app. Changes made to the code on the left are not shown on the right until you click the `Refresh App` button at the top.
+
+  * At the bottom is the browsers web inspector.
 
 [Next: IPFS Storage](https://github.com/dluxio/dluxio/wiki/IPFS-Storage)
