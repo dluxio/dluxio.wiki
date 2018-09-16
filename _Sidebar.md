@@ -19,8 +19,8 @@
   - [Device Detection](https://github.com/dluxio/dluxio/wiki/Device-Detection)
   - [Camera Rig](https://github.com/dluxio/dluxio/wiki/Camera-Rig)
   - [Controller Configuration](https://github.com/dluxio/dluxio/wiki/Controller-Configuration)
-  - Touch Controls & Hands
-  - Gaze Controls & Cursor
+  - [Touch Controls & Hands](https://github.com/dluxio/dluxio/wiki/Touch-Controls-&-Hands)
+  - [Gaze Controls & Cursor](https://github.com/dluxio/dluxio/wiki/Gaze-Controls-&-Cursor)
 * Steem Integration
   - Login
   - Voting
