@@ -2,7 +2,7 @@ All assets used to build your experiences get stored on the distributed interpla
 
 **We recommend creating a globalupload.io account so you can keep track of all your assets and recall the hash easily.** 
 
-1. To access the uploader, click the `IPFS assets` button, then Sign up. Create an account before uploading.
+1. To access the uploader, click the `IPFS assets` button, then `Sign up`. Create an account before uploading.
 
 > _If you don't see the IPFS Assets button, click Show Live. In the URL bar, add "/build.html" to the path and press Enter to load the dlux IDE._
 
