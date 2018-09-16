@@ -1,4 +1,4 @@
-Welcome to dlux! Begin building anything.
+Welcome to dlux! Start building anything.
 
 The goal of this project is to incentivize vr adoption in the best possible way we can imagine: open source and on chain.
 
