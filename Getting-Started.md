@@ -12,4 +12,4 @@ Our AR project on Glitch comes pre-configured for you to start using a marker to
 
 Take take some time to learn about how we've setup the Glitch IDE so you can start creating!
 
-[Next: Glitch IDE](https://github.com/dluxio/dluxio/wiki/Glitch-IDE)
+[Next: dlux IDE](https://github.com/dluxio/dluxio/wiki/dlux-IDE)
