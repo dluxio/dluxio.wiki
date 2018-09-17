@@ -4,13 +4,23 @@ It's okay if it's not quite perfect, or still a work in progress.
 
 You can continue to refine your scene in Glitch and post it again in the future. Steem is a proof-of-brain blockchain that is ideal for posting updates that are monetizable for crypto via a reward pool.
 
-Click the Download post to Upload link in the header of the dlux IDE. Change .html to .txt then click the IPFS assets button and upload your_scene.txt and copy the hash.
+1. Visit [dlux.io](https://dlux.io) and log on then use the same menu to `create post`
 
-Now you're ready to use the form at dlux.io/post to input the VR scene hash.
+![image.png](https://ipfs.busy.org/ipfs/QmdF2KhKH7x5csXuABW249rMXAk6MJtutdu8ZEC3jdGqfB)
 
-Capture a 360 of your experience, upload it to globalupload.io, and add the hash to the dlux.io form.
+2. Copy and paste the IPFS hashes from the IPFS assets manager into the dlux VR form
+> Only paste the hash, which looks like `Qrandomgarbage`
+  * Hash for the `HTML` scene file
+  * Hash for the 16x9 blog preview image
+  * Hash for the 360 portal preview image
 
-Capture a traditional photo of your experience, upload it, and add the hash to the dlux.io form.
+![image.png](https://ipfs.busy.org/ipfs/QmRkMddpAuUb4pYJMgKSfabNXd8ML2K8oAmWS55vvupFya)
+
+![image.png](https://ipfs.busy.org/ipfs/Qmeik7y4TWDN8PrQPsMP3WTeqLzkvagbzZNiae8GzCFiNw)
+13. Write a title, blog entry, and up to five tags(lowercase, no space, comma separated). Then press "Post to STEEM"
+![image.png](https://ipfs.busy.org/ipfs/QmZyDFzqyKzKQ6zLeXNiB559P6SwXJr6tVKThKGzjqh4zW)
+14. Ta-da! You've posted a dApp to STEEM
+
 
 Add a title and description.
 
