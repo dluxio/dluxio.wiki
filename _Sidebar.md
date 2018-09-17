@@ -3,7 +3,7 @@
   - [dlux IDE](https://github.com/dluxio/dluxio/wiki/dlux-IDE)
   - [IPFS Storage](https://github.com/dluxio/dluxio/wiki/IPFS-Storage)
   - [Update Your App](https://github.com/dluxio/dluxio/wiki/Update-Your-App)
-  - [Preview & Inspector](https://github.com/dluxio/dluxio/wiki/Preview-&-Inspector)
+  - [Inspector & Preview](https://github.com/dluxio/dluxio/wiki/Inspector-&-Preview)
   - [Publish Your App](https://github.com/dluxio/dluxio/wiki/Publish-Your-App)
 * [Assets](https://github.com/dluxio/dluxio/wiki/Assets)
   - [360 Images](https://github.com/dluxio/dluxio/wiki/360-Images)
