@@ -38,11 +38,11 @@ For the blog, you need a traditional preview image, and for the portal inside dl
 
 Now that you've finished uploading all your assets and previews, you need to upload the code for your scene.
 
-1. Click `Download Post to Upload`
+1. Click `Download Post to Upload` at the top of the IDE
 
-2. Change the file extension from `.html` to `.txt`
+2. On the downloaded file, change the extension from `.html` to `.txt`
 
-3. Upload the scene to [IPFS](https://github.com/dluxio/dluxio/wiki/IPFS-Storage)
+3. Upload `your_scene.txt` to [IPFS](https://github.com/dluxio/dluxio/wiki/IPFS-Storage)
 
 You're finally ready to publish your app!
 
