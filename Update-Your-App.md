@@ -10,10 +10,9 @@ Scroll down to around line 350 and you should see the tags `<body>` and `<a-scen
 
 ![image.png](https://ipfs.busy.org/ipfs/QmdPebfSB7BGNyxMwtQpZe6aELPWefuue6n4mDow2fEWu7)
 
-2. Add `<a-image src="#splash"position="0 1.6 -2" ></a-image>`to place the image in front of the spawn point.
+2. _Inside _the `<a-scene>` tags but _outside _the `<a-assets>` tag, add `<a-image src="#myImage"position="0 1.6 -2" ></a-image>`to place the image in front of the spawn point.
 
 ![image.png](https://ipfs.busy.org/ipfs/QmfWZaXXVpZ1zrthgwWb8Cxot52NiTvfFBURXCZDi5FDhb)
-
 
 Click `Refresh App` to see your changes reflected in the preview on the right side of the screen.
 
