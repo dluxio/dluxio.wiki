@@ -14,9 +14,9 @@ You can continue to refine your scene in Glitch and post it again in the future.
 
 ![image.png](https://ipfs.busy.org/ipfs/QmRkMddpAuUb4pYJMgKSfabNXd8ML2K8oAmWS55vvupFya)
 
-![image.png](https://ipfs.busy.org/ipfs/Qmeik7y4TWDN8PrQPsMP3WTeqLzkvagbzZNiae8GzCFiNw)
-
 3. Write a title and blog entry describing the app, and anything else you'd like to say.
+
+![image.png](https://ipfs.busy.org/ipfs/Qmeik7y4TWDN8PrQPsMP3WTeqLzkvagbzZNiae8GzCFiNw)
 
 4. Select a category such as dlux-game, dlux-app, dlux-art, dlux-video, or dlux-education, and add any other tags you'd like, lowercase with no spaces, separated by commas.
 
