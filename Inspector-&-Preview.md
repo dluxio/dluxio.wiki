@@ -1,27 +1,47 @@
-Take your vr app for a test spin.
+Click on your app and take it for a test spin.
 
-You can crack it open and look under the hood anytime by pressing "CTL + ALT + i" or "CMD + OPT + i".
+You can crack it open and look under the hood anytime by pressing `CTL + ALT + i` or `CMD + OPT + i`.
 
 This is called the Inspector, and it is an extremely powerful tool for looking at your scene in 3D.
 
-You can also edit your scene, place objects, rotate them, etc.
+You can use it edit your scene, place objects, rotate them, etc.
 
-Unfortunately there is no automated way to save these changes, so you must update the code in the left side of the dlux IDE while you use the Inspector on the right side.
+Currently there is no automated way to save these changes, so you must transpose the information over to the code side on the left if you like the change you've made in the Inspector on the right.
 
-Changes between the two sides will not be in sync until you click Update App. This will reload the app, destroying any changes you've made via the Inspector, and loading in any changes you've made via the code panel.
+Changes on the left side will not appear in the right side until you click `Update App`. This reloads the app with any fresh changes from the code panel, and destroys any changes you've made via the Inspector, so only do this after transposing all information you want to keep.
 
-1. Click in the VR app and press `<ctrl>+<alt>+i` to bring up the inspector. Use the arrows and controls to place your item. Copy the attributes from the inspector to the `a-image` tag. Press refresh app once you have transposed all relevant data.
+1. Click in the VR app and press `CTL + ALT + i` to bring up the inspector.
+
+2. Use the movement arrows and controls to place your item.
+
+3. Copy the attributes from the inspector to the `<a-image>` tag, such as `position="2 2 2" rotation="90 180 0"`
+
+4. Press `Refresh App` once you've transposed all relevant data, remember, this will destroy work done in the Inspector!
 
 ![image.png](https://ipfs.busy.org/ipfs/Qmba3cNe49NUFgmC7SoRBeagGPvckjPX4ph76NqsvdXqcw)
 
-2. Visit and test your app from multiple devices or tabs to test network features and VR controls.
+5. Visit and test your app from multiple devices or tabs to test network features and VR controls.
 
 ![image.png](https://ipfs.busy.org/ipfs/QmWJBBY8bwZPBADKYyb9zK3BFzdjtMAqh5LG4Zn7q9ZWJZ)
 
-3. Take a 16x9 traditional photo for the Steem blog entry by pressing `CTL + ALT + s` and upload the photo to IPFS.
+Once you're happy with how your app is working, you need to generate the preview so others know what they're clicking on.
 
-4. Take a 360 photo for the portal preview by pressing `CTL + ALT + SHIFT + s` and upload the photo to IPFS.
+For the blog, you need a traditional preview image, and for the portal inside dlux that goes to your experience, you need a 360 preview image.
 
-5. Click `Download Post to Upload` and change the file extension from `.html` to `.txt` then upload to IPFS.
+1. Take a 16x9 traditional photo for the Steem blog entry by pressing `CTL + ALT + s`.
+
+2. Take a 360 photo for the portal preview by pressing `CTL + ALT + SHIFT + s`.
+
+3. Upload both photos to IPFS.
+
+Now that you've finished uploading all your assets and previews, you need to upload the code for your scene.
+
+1. Click `Download Post to Upload`
+
+2. Change the file extension from `.html` to `.txt`
+
+3. Upload the scene to IPFS.
+
+You're finally ready to publish your app!
 
 [Next: Publish Your App](https://github.com/dluxio/dluxio/wiki/Publish-Your-App)
