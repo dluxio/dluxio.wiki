@@ -30,9 +30,9 @@ Once you're happy with how your app is working, you need to generate the preview
 
 For the blog, you need a traditional preview image, and for the portal inside dlux that goes to your experience, you need a 360 preview image.
 
-1. Take a 16x9 traditional photo for the Steem blog entry by pressing `CTL + ALT + s`.
+1. Take a 16x9 traditional photo for the Steem blog entry by pressing `CTL + ALT + s`
 
-2. Take a 360 photo for the portal preview by pressing `CTL + ALT + SHIFT + s`.
+2. Take a 360 photo for the portal preview by pressing `CTL + ALT + SHIFT + s`
 
 3. Upload both photos to [IPFS](https://github.com/dluxio/dluxio/wiki/IPFS-Storage)
 
