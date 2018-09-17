@@ -1,6 +1,6 @@
 All assets used to build your experiences get stored on the distributed interplanetary file system. We've made this as simple as possible for the time being by leveraging globalupload.io inside the dlux IDE on Glitch.
 
-**We recommend creating a globalupload.io account so you can keep track of all your assets and recall the hash easily.** 
+**We recommend creating a GlobalUpload.io account so you can keep track of all your assets and recall the hash easily.** 
 
 1. To access the uploader, click the `IPFS assets` button, then `Login` or `Sign up`. Create an account before uploading!
 
