@@ -4,4 +4,4 @@
 
 Link the hash in the asset manager.
 
-[Next: Traditional Videos](https://github.com/dluxio/dluxio/wiki/Traditional-Videos)
+[Next: Models & Textures](https://github.com/dluxio/dluxio/wiki/Models-&-Textures)
