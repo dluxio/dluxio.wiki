@@ -1,6 +1,6 @@
 Once you remix one of our [boilerplate projects on Glitch](https://github.com/dluxio/dluxio/wiki/Getting-Started), be sure to create an account so your apps get saved and you can find them again later. Then, take a moment to familiarize yourself and setup the IDE (Integrated Development Environment)
 
-We recommend creating a Glitch account so you can keep track of all your apps and collaborate easily.
+**We recommend creating a Glitch account so you can keep track of all your apps and collaborate easily.**
 
 1. Under your `User options` turn off `Refresh App on Changes` and turn on `Wrap Text`
 
