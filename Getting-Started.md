@@ -2,7 +2,7 @@
 
 ![DLUX Open VR Platform](https://camo.githubusercontent.com/954558e3ca2d68e0034cae13663d9807dcce3fcf/68747470733a2f2f697066732e627573792e6f72672f697066732f516d64354b78395548366a666e5a6748724a583339744172474e6b514253376359465032357a3467467132576f50)
 
-To fully utilize our platform, we strongly recommend creating a Steem account. It can take some time for your account to activate, but you can start building apps immediately.
+**To fully utilize our platform, you must have a Steem account. It can take some time for your account to activate, but you can start building apps immediately.**
 
   * **Signup for Steem here:**[https://signup.steemit.com/](https://signup.steemit.com/) 
 
