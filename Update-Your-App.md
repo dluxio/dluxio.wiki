@@ -20,4 +20,4 @@ Click `Refresh App` to see your changes reflected in the preview on the right si
 
 > _If you don't see the `Refresh App` button, click `Show Live`, then in the URL bar, add `/build.html` to the path and press Enter to load the dlux IDE._
 
-[Next: Preview & Inspector](https://github.com/dluxio/dluxio/wiki/Preview-&-Inspector)
+[Next: Inspector & Preview](https://github.com/dluxio/dluxio/wiki/Inspector-&-Preview)
