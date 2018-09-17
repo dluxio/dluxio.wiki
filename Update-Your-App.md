@@ -10,7 +10,7 @@ Scroll down to around line 350 and you should see the tags `<body>` and `<a-scen
 
 ![image.png](https://ipfs.busy.org/ipfs/QmdPebfSB7BGNyxMwtQpZe6aELPWefuue6n4mDow2fEWu7)
 
-2. Inside the `<a-scene>` tags but _outside_the `<a-assets>` tag, add `<a-image src="#myImage"position="0 1.6 -2" ></a-image>`to place the image in front of the spawn point.
+2. Inside the `<a-scene>` tags but _outside_ the `<a-assets>` tag, add `<a-image src="#myImage"position="0 1.6 -2" ></a-image>`to place the image in front of the spawn point.
 
 ![image.png](https://ipfs.busy.org/ipfs/QmfWZaXXVpZ1zrthgwWb8Cxot52NiTvfFBURXCZDi5FDhb)
 
