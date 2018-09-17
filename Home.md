@@ -12,6 +12,6 @@ We recognize that in order for vr to take off, its creation needs to reach a poi
 
 Remix our Glitch projects to immediately begin building experiences that earn you rewards by publishing to Steem. Experiences that run on nearly any device, computer, and head mounted display through the web browser.
 
-Deploy your next game, experience, video, whatever at no cost with no programming expertise. We'll show you how.
+Deploy your next game, video, or experience at no cost with no programming expertise. We'll show you how.
 
 [Next: Getting Started](https://github.com/dluxio/dluxio/wiki/Getting-Started)
