@@ -1,4 +1,4 @@
-## We've made it easy to get up and running with development by doing all integration so you can start creating right away!
+## We've made it easy to get up and running with development by handling all the technical integration so you can start creating right away!
 
 ![DLUX Open VR Platform](https://camo.githubusercontent.com/954558e3ca2d68e0034cae13663d9807dcce3fcf/68747470733a2f2f697066732e627573792e6f72672f697066732f516d64354b78395548366a666e5a6748724a583339744172474e6b514253376359465032357a3467467132576f50)
 
