@@ -14,6 +14,6 @@ Our AR project on Glitch comes pre-configured for you to start using a marker to
 
   * **Remix the AR boilerplate here:** [https://glitch.com/edit/#!/remix/pollen-gem](https://glitch.com/edit/#!/remix/pollen-gem)
 
-Take take some time to learn about how we've setup the IDE on Glitch so you can start creating!
+Make sure to create a Glitch account so you can keep track of your apps. And take take some time to learn about how we've setup our IDE on Glitch to make it as easy as possible for you to start creating!
 
 [Next: dlux IDE](https://github.com/dluxio/dluxio/wiki/dlux-IDE)
