@@ -1,4 +1,4 @@
-Once you remix one of our [boiler-plate projects on Glitch](https://github.com/dluxio/dluxio/wiki/Getting-Started), take a moment to familiarize yourself and setup the IDE (Integrated Development Environment)
+Once you remix one of our [boilerplate projects on Glitch](https://github.com/dluxio/dluxio/wiki/Getting-Started), take a moment to familiarize yourself and setup the IDE (Integrated Development Environment)
 
 1. Under your `User options` turn off `Refresh App on Changes` and turn on `Wrap Text`
 
