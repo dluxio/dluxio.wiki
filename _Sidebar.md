@@ -25,3 +25,4 @@
   - [Login](https://github.com/dluxio/dluxio/wiki/Login)
   - [Voting](https://github.com/dluxio/dluxio/wiki/Voting)
   - [Wallet](https://github.com/dluxio/dluxio/wiki/Wallet)
+  - [Economy](https://github.com/dluxio/dluxio/wiki/Economy)
