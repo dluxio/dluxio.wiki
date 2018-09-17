@@ -2,14 +2,21 @@ On the far left navigation panel, click on `_public_/post.html`
 
 Scroll down to around line 350 and you should see the tags `<body>` and `<a-scene>`. This is where your vr scene begins. You build the scene using A-Frame HTML tags which are a wrapper for THREE.js, a JavaScript library for making 3D websites.
 
-Find `<a-assets>` and add an item you've uploaded to IPFS as a child.
+1. Find `<a-assets>` and add an item you've uploaded to IPFS as a child.
 
-`<a-assets>` 
-`<a-asset-item id="myImage" src="https://ipfs.io/ipfs/QmQM1T6kbDnSwFVfx41SL2ndXFHLaWTe4WT7JTk5fpE4cC"></a-asset-item>` 
-`</a-assets>`
+  * `<a-assets>` 
+  * `<a-asset-item id="myImage" src="https://ipfs.io/ipfs/QmQM1T6kbDnSwFVfx41SL2ndXFHLaWTe4WT7JTk5fpE4cC"></a-asset-item>` 
+  * `</a-assets>`
 
-Click `Update App` to see your changes reflected in the preview on the right side of the screen.
+![image.png](https://ipfs.busy.org/ipfs/QmdPebfSB7BGNyxMwtQpZe6aELPWefuue6n4mDow2fEWu7)
 
-> _If you don't see the `IPFS assets` button, click `Show Live`, then in the URL bar, add `/build.html` to the path and press Enter to load the dlux IDE._
+2. Add `<a-image src="#splash"position="0 1.6 -2" ></a-image>`to place the image in front of the spawn point.
+
+![image.png](https://ipfs.busy.org/ipfs/QmfWZaXXVpZ1zrthgwWb8Cxot52NiTvfFBURXCZDi5FDhb)
+
+
+Click `Refresh App` to see your changes reflected in the preview on the right side of the screen.
+
+> _If you don't see the `Refresh App` button, click `Show Live`, then in the URL bar, add `/build.html` to the path and press Enter to load the dlux IDE._
 
 [Next: Preview & Inspector](https://github.com/dluxio/dluxio/wiki/Preview-&-Inspector)
