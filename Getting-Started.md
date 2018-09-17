@@ -4,7 +4,7 @@
 
 **To fully utilize our platform, you must have a Steem account. It can take some time for your account to activate, but you can start building apps immediately.**
 
-  * **Signup for Steem here:**[https://signup.steemit.com/](https://signup.steemit.com/) 
+  * **Signup for Steem here:** [https://signup.steemit.com/](https://signup.steemit.com/) 
 
 Our VR project on Glitch comes setup with player controls and detection for desktop, mobile, and HMD to customize the experience the right way. It also has built in Steem integration, so when you're ready you can post straight to the Steem blockchain to earn rewards from upvotes.
 
