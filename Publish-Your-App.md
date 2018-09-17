@@ -9,7 +9,7 @@ You can continue to refine your scene in Glitch and post it again in the future.
 ![image.png](https://ipfs.busy.org/ipfs/QmdF2KhKH7x5csXuABW249rMXAk6MJtutdu8ZEC3jdGqfB)
 
 2. Copy and paste the IPFS hashes from the IPFS assets manager into the dlux VR form
-> Only paste the hash, which looks like `Qrandomgarbage`
+> _Only paste the hash, which looks like_ `Qrandomgarbage`
   * Hash for the `HTML` scene file
   * Hash for the 16x9 blog preview image
   * Hash for the 360 portal preview image
