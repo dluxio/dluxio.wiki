@@ -1,6 +1,8 @@
 On the far left navigation panel, click on `public/post.html`
 
-Scroll down to around line 350 and you should see the tags `<body>` and `<a-scene>`. This is where your vr scene begins. You build the scene using A-Frame HTML tags which are a wrapper for THREE.js, a JavaScript library for making 3D websites.
+Scroll down to around line 350 and you should see the tags `<body>` and `<a-scene>`. This is where your vr scene begins. 
+
+XR scenes are built using A-Frame HTML tags that act as a wrapper for THREE.js, a JavaScript library for making 3D websites. [https://aframe.io/docs/0.8.0/introduction/](https://aframe.io/docs/0.8.0/introduction/)
 
 1. Find `<a-assets>` and add an item you've uploaded to IPFS as a child.
 
