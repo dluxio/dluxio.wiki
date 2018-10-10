@@ -5,6 +5,7 @@
   - [Update Your App](https://github.com/dluxio/dluxio/wiki/Update-Your-App)
   - [Inspector & Preview](https://github.com/dluxio/dluxio/wiki/Inspector-&-Preview)
   - [Publish Your App](https://github.com/dluxio/dluxio/wiki/Publish-Your-App)
+  - [Edit Published App](https://github.com/dluxio/dluxio/wiki/Editing-a-VR-or-AR-dApp)
 * [Assets](https://github.com/dluxio/dluxio/wiki/Assets)
   - [Images](https://github.com/dluxio/dluxio/wiki/Images)
   - [Videos](https://github.com/dluxio/dluxio/wiki/Videos)
