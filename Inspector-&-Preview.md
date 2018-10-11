@@ -44,4 +44,4 @@ Now that you've finished uploading all your assets and previews, you need to upl
 
 You're finally ready to publish your app!
 
-[Next: Publish Your App](https://github.com/dluxio/dluxio/wiki/Publish-Your-App)
+[Next: Publish Your dApp](https://github.com/dluxio/dluxio/wiki/Publish-Your-dApp)
