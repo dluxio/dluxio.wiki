@@ -16,4 +16,4 @@ All assets used to build your experiences get stored on the distributed interpla
 
 4. Copy the ipfs url so you can add it to your app!
 
-[Next: Update Your App](https://github.com/dluxio/dluxio/wiki/Update-Your-App)
+[Next: Update Your dApp](https://github.com/dluxio/dluxio/wiki/Update-Your-dApp)
