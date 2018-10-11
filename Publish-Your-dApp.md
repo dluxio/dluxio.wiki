@@ -28,4 +28,4 @@ After uploading all assets, previews, and code, you're ready to post to Steem fr
 
 Ta-da! You've posted a dApp to Steem
 
-[Next: Update Your AR or VR dApp](https://github.com/dluxio/dluxio/wiki/Update-Your-AR-or-VR-dApp)
+[Next: Edit STEEM Post](https://github.com/dluxio/dluxio/wiki/Edit-STEEM-Post)
