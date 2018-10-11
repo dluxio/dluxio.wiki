@@ -1,5 +1,5 @@
 ### Eventually there will be a button for this.
-#### For now, if you want to edit the blog post that contains your dApp to update it instead of creating a freshly monetizable post, you can follow these steps:
+#### If##  you need to edit the Steem post that contains your dApp, follow these steps:
 * Ensure you are logged in as the owner of the dApp(the username that posted it)
 * Navigate to your dapp on dlux.io or localhost
 * `/dlux/@username/permLink` in the address bar needs to be changed to `/post/edit/@username/permLink`
