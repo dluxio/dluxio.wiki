@@ -1,5 +1,5 @@
 ### Eventually there will be a button for this.
-#### If you need to edit the Steem po st that contains your dApp, like update the preview images or html, follow these steps:
+#### If you need to edit the Steem post that contains your dApp, such as update the preview images or html, follow these steps:
 * Ensure you are logged in as the owner of the dApp(the username that posted it)
 * Navigate to your dapp on dlux.io or localhost
 * `/dlux/@username/permLink` in the address bar needs to be changed to `/post/edit/@username/permLink`
