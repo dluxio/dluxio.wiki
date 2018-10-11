@@ -6,3 +6,5 @@
   * Now you have the screen to change the metadata that is the ipfs reference to your app. As well as the title and blog post. 
 
 Press Submit at the bottom and your steempost will be updated. This action takes Resource Credits.
+
+[Next: Assets](https://github.com/dluxio/dluxio/wiki/Assets)
