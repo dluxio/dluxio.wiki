@@ -40,9 +40,7 @@ Now that you've finished uploading all your assets and previews, you need to upl
 
 1. Click `Download Post to Upload` at the top of the IDE
 
-2. On the downloaded file, change the extension from `.html` to `.txt`
-
-3. Upload `your_scene.txt` to [IPFS](https://github.com/dluxio/dluxio/wiki/IPFS-Storage)
+2. Upload `your_scene.txt` to [IPFS](https://github.com/dluxio/dluxio/wiki/IPFS-Storage)
 
 You're finally ready to publish your app!
 
