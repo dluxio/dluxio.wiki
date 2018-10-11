@@ -2,7 +2,7 @@ Click on your app and take it for a test spin.
 
 You can crack it open and look under the hood anytime by pressing:
 
- `CTL + ALT + i` or `CMD + OPT + i`
+ `CTL + ALT + i`
 
 This is called the Inspector, and it is an extremely powerful tool for looking at your scene in 3D.
 
