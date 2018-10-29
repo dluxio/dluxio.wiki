@@ -14,7 +14,7 @@ var postData = {
           permlink: permLink, //optional: will autogenerate if not supplied
           parentAuthor: '', //optional: make comments
           parentPermlink: '', //optional: make comments
-          beneficiaries: {disregardfiat:1000, markegiles:1000}, //optional: incentivize yourself!!
+          beneficiaries: {disregardfiat:1000, markegiles:1000}, //optional: incentivize yourself. (Max 3000)
           customJSON: {
             tags: otherTags, // you are responsible for tags
             subApp: 'SuperCraftLoader/v0.1', //name the application that will be posted
