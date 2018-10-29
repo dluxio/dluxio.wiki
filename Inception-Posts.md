@@ -15,13 +15,13 @@ var postData = {
           parentAuthor: '', //optional: make comments
           parentPermlink: '', //optional: make comments
           beneficiaries: {disregardfiat:1000, markegiles:1000}, //optional: incentivize yourself. (Max 3000)
-          customJSON: {
+          customJSON: JSON.stringify({
             tags: otherTags, // you are responsible for tags
             subApp: 'SuperCraftLoader/v0.1', //name the application that will be posted
             xr: false, //if you'd like the XR interface or 
             vrHash: 'QmbDb84sAVJYYw7qHFwiX88QRswWu8d7sf4Wr5sYWHSzJZ', //an ar or vr hash must be specified
             appSpecificData: userVar //anything else needed to make the dApp work
-          },
+          }),
         }
 ```
 On the user's side a few items will be added to this data, such as the dlux main app and dlux beneficiary information as well as an "attorney" so users will be able to see which users dApp helped them make a this post.
