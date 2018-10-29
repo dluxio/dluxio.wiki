@@ -25,4 +25,4 @@
   - [Voting](https://github.com/dluxio/dluxio/wiki/Voting)
   - [Wallet](https://github.com/dluxio/dluxio/wiki/Wallet)
   - [Economy](https://github.com/dluxio/dluxio/wiki/Economy)
-  - [Inception Posts](https://github.com/dluxio/dluxio/wiki/Economy)
+  - [Inception Posts](https://github.com/dluxio/dluxio/wiki/Inception-Posts)
