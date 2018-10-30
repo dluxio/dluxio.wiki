@@ -13,7 +13,7 @@ var postData = {
           body: body, //required
           permlink: permLink, //optional: will autogenerate if not supplied
           parentAuthor: '', //optional: make comments
-          parentPermlink: '', //optional: make comments
+          parentPermlink: '', //optional: make comments | change categories
           beneficiaries: {disregardfiat:1000, markegiles:1000}, //optional: incentivize yourself. (Max 3000)
           customJSON: JSON.stringify({
             tags: otherTags, // you are responsible for tags
