@@ -1,10 +1,10 @@
-Once you're happy with how your experience is looking, you should post it to Steem, even if it's not quite perfect, or still a work in progress. 
+Once you're happy with how your experience is looking, you should post it to Steem, even if it's not quite perfect, or still a work in progress.
 
 You can continue to refine your scene in Glitch and post it again in the future. Steem is a proof-of-brain blockchain that is ideal for posting updates that are monetizable for crypto via a reward pool.
 
 After uploading all assets, previews, and code, you're ready to post to Steem from dlux.io
 
-1. Visit [dlux.io](https://dlux.io) and log on then use the same menu to `create post`
+1. Visit [dlux.io](https://dlux.io/post) and log in
 
 ![image.png](https://ipfs.busy.org/ipfs/QmdF2KhKH7x5csXuABW249rMXAk6MJtutdu8ZEC3jdGqfB)
 
