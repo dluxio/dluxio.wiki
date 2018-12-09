@@ -3,11 +3,6 @@ As the player moves around the world, we must define where the player may and ma
 
 A navmesh is a simplified version of the floor, and can be used for collision detection with teleportation controls, as well as constraining movement controls.
 
-We will be using:
-* Pathfinding in A-Frame Extras by Don McCurdy ([GitHub Source](https://github.com/donmccurdy/aframe-extras/tree/master/src/pathfinding))
-* Controls in A-Frame Extras by Don McCurdy ([GitHub Source](https://github.com/donmccurdy/aframe-extras/tree/master/src/controls))
-* A-Frame Teleport Controls by Fernando Serrano ([GitHub Source](https://github.com/fernandojsg/aframe-teleport-controls))
-
 # How to Create a Navmesh
 There are many different ways to create the glTF for your navmesh. Here are some of the workflows we have had success with.
 ## Navigation Mesh A-Frame Inspector Plugin
@@ -60,7 +55,10 @@ Now that you have created a navmesh for your scene, you must reference it in you
 
 If you're not, here are some step-by-step instructions to get navmesh working in A-Frame.
 
-Include A-Frame Extras and Teleport Controls in your head:
+We will be using:
+* Pathfinding in A-Frame Extras by Don McCurdy ([GitHub Source](https://github.com/donmccurdy/aframe-extras/tree/master/src/pathfinding))
+* Controls in A-Frame Extras by Don McCurdy ([GitHub Source](https://github.com/donmccurdy/aframe-extras/tree/master/src/controls))
+* A-Frame Teleport Controls by Fernando Serrano ([GitHub Source](https://github.com/fernandojsg/aframe-teleport-controls))
 
 ```html
 <html>
@@ -129,3 +127,4 @@ AFRAME.registerComponent('nav-pointer', {
 </body>
 </html>
 ```
+[Example on Glitch](https://right-volcano.glitch.me)
