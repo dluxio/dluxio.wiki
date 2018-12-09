@@ -5,7 +5,7 @@ A navmesh is a simplified version of the floor, and can be used for collision de
 
 # How to Create a Navmesh
 There are many different ways to create the glTF for your navmesh. Here are some of the workflows we have had success with.
-## Navigation Mesh A-Frame Inspector Plugin
+### Navigation Mesh A-Frame Inspector Plugin
 Don McCurdy's plugin for the A-Frame Inspector allows creating of a navigation mesh from an existing A-Frame scene 
 
 ![A-Frame Inspector Plugin Recast](https://user-images.githubusercontent.com/1848368/40598442-a2d92fac-61fc-11e8-9dfe-4de1c56ee6e6.gif)
@@ -27,15 +27,15 @@ Don McCurdy's plugin for the A-Frame Inspector allows creating of a navigation m
 * Adjust parameters and click `build` until desired mesh is achieved
 3. Export the navigation mesh as a glTF file
 4. Load the final navigation mesh into your scene as a normal model
-## In Tinkercad
+### In Tinkercad
 1. Create your scene
 2. Create a floor for your scene
 * Draw planes (flat, angled, etc) to represent where players can walk
 * Group all planes into one model
 3. Isolate and export only the floor model as OBJ
-## In Blender
+### In Blender
 See Don McCurdy's post here: [https://medium.com/@donmccurdy/creating-a-nav-mesh-for-a-webvr-scene-b3fdb6bed918](https://medium.com/@donmccurdy/creating-a-nav-mesh-for-a-webvr-scene-b3fdb6bed918)
-## With A-Frame Primitives
+### With A-Frame Primitives
 You can make a navigation mesh in A-Frame out of primitives.
 ```html
 <a-scene renderer="gammaOutput: true" background="color: lightblue;">
@@ -62,8 +62,14 @@ Go to [https://gltf-viewer.donmccurdy.com](https://gltf-viewer.donmccurdy.com) a
 Click on the Performance disclosure triangle to view performance stats. Your navmesh.gltf should achieve 60 fps or higher for smooth performance.
 
 # How to Use a Navmesh
-Now that you have created a navmesh for your scene, you must reference it in your scene. If you're working from a dlux boilerplate, this is as simple as linking to it in the line `<a-entity gltf-model="navmesh.gltf" nav-mesh></a-entity>`.
+Now that you have created a navmesh for your scene, you must reference it in your scene.
 
+### Built in to dlux
+If you're working from a dlux boilerplate, this is as simple as linking to it in the line
+```html
+<a-entity gltf-model="navmesh.gltf" nav-mesh></a-entity>
+```
+### Start from scratch
 If you're not, here are some step-by-step instructions to get navmesh working in A-Frame.
 
 We will be using:
