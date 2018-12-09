@@ -1,13 +1,12 @@
-> A navigation mesh, or navmesh, is an abstract data structure used in artificial intelligence applications to aid agents in pathfinding through complicated spaces. This approach has been known since at least the mid-1980s in robotics, where it has been called a meadow map, and was popularized in video game AI in 2000.
-> [Wikipedia](https://en.wikipedia.org/wiki/Navigation_mesh)
-
 # What & Why
 As the player moves around the world, we must define where the player may and may not go. The best way to achieve high performance is by defining a navmesh.
+
+> A navigation mesh, or navmesh, is an abstract data structure used in artificial intelligence applications to aid agents in pathfinding through complicated spaces. This approach has been known since at least the mid-1980s in robotics, where it has been called a meadow map, and was popularized in video game AI in 2000. [_Wikipedia_](https://en.wikipedia.org/wiki/Navigation_mesh)
 
 A navmesh is a simplified version of the floor, and can be used for collision detection with teleportation controls, as well as constraining movement controls.
 
 ### Built into dlux
-Navmesh comes built into dlux boilerplates, and should be updated as the scene changes. Once you build your scene, generate a navmesh, and reference it in the scene by linking to it in this line of code:
+Navmesh comes built into dlux boilerplates, and should be updated as the scene changes. Once you build your scene, create a navmesh, then reference it in the scene by linking to it in this line of code:
 ```html
 <a-entity gltf-model="navmesh.gltf" nav-mesh></a-entity>
 ```
