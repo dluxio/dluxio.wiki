@@ -3,6 +3,7 @@ As the player moves around the world, we must define where the player may and ma
 
 A navmesh is a simplified version of the floor, and can be used for collision detection with teleportation controls, as well as constraining movement controls.
 
+### Built into dlux
 Navmesh comes built into dlux boilerplates, and should be updated as the scene changes. Once you build your scene, generate a navmesh, and reference it in the scene by linking to it in this line of code:
 ```html
 <a-entity gltf-model="navmesh.gltf" nav-mesh></a-entity>
