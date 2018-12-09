@@ -8,7 +8,7 @@ This is called the Inspector, and it is an extremely powerful tool for looking a
 
 You can use it edit your scene, place objects, rotate them, etc.
 
-Currently there is no automated way to save these changes, so you must transpose the information from the Inspector on the right to the code panel on the left.
+**Currently there is no automated way to save these changes, so you must transpose the information from the Inspector on the right to the code panel on the left.**
 
 Changes made on the left side will not appear in the right side until you click `Update App`. This reloads the app with any fresh changes from the code panel, and destroys any changes you've made via the Inspector, so only do this after transposing all information you want to keep.
 
@@ -18,11 +18,13 @@ Changes made on the left side will not appear in the right side until you click 
 
 3. Copy the attributes from the inspector to the `<a-image>` tag, such as `position="2 2 2" rotation="90 180 0"`
 
-4. Press `Refresh App` once you've transposed all relevant data, remember, this will destroy work done in the Inspector!
+4. Paste or transpose the attributes into the code panel. Double check you copied everything over!
+
+5. Once you've transposed all relevant data, press `Refresh App` - remember, this will destroy work done in the Inspector!
 
 ![image.png](https://ipfs.busy.org/ipfs/Qmba3cNe49NUFgmC7SoRBeagGPvckjPX4ph76NqsvdXqcw)
 
-5. Visit and test your app from multiple devices or tabs to test network features and VR controls.
+6. Visit and test your app from multiple devices or tabs to test network features and VR controls.
 
 ![image.png](https://ipfs.busy.org/ipfs/QmWJBBY8bwZPBADKYyb9zK3BFzdjtMAqh5LG4Zn7q9ZWJZ)
 
