@@ -5,11 +5,11 @@ Scroll down to around line 350 and you should see the tags `<body>` and `<a-scen
 XR scenes are built using A-Frame HTML tags that act as a wrapper for THREE.js, a JavaScript library for making 3D websites. [https://aframe.io/docs/0.8.0/introduction/](https://aframe.io/docs/0.8.0/introduction/)
 
 1. Find `<a-assets>` and add an item you've uploaded to IPFS as a child.
-
-  * `<a-assets>`
-  * `<a-asset-item id="splash" src="https://ipfs.io/ipfs/QmQM1T6kbDnSwFVfx41SL2ndXFHLaWTe4WT7JTk5fpE4cC"></a-asset-item>`
-  * `</a-assets>`
-
+```html
+<a-assets>
+  <a-asset-item id="splash" src="https://ipfs.io/ipfs/QmQM1T6kbDnSwFVfx41SL2ndXFHLaWTe4WT7JTk5fpE4cC"></a-asset-item>
+</a-assets>
+```
 ![image.png](https://ipfs.busy.org/ipfs/QmdPebfSB7BGNyxMwtQpZe6aELPWefuue6n4mDow2fEWu7)
 
 2. Inside the `<a-scene>` tags but _outside_ the `<a-assets>` tag, add `<a-image src="#splash"position="0 1.6 -2" ></a-image>`to place the image in front of the spawn point.
