@@ -31,8 +31,8 @@ Don McCurdy's plugin for the A-Frame Inspector allows creating of a navigation m
 <a-scene inspector-plugin-recast>
 ```
 * Press `Ctl` + `Alt / Opt` + `I` to access the inspector
-* Click `build` to see the mesh
-* Adjust parameters and click `build` until desired mesh is achieved
+* Click `Build` to see the mesh
+* Adjust parameters and click `Build` until desired mesh is achieved
 3. Export the navigation mesh as a glTF file
 4. Load the final navigation mesh into your scene as a normal model
 ### In Tinkercad
