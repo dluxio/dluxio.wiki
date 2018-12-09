@@ -1,3 +1,3 @@
 Components are modular blocks of code
 
-[Next: Navmesh](https://github.com/dluxio/dluxio/wiki/Navmesh)
+[Next: Player Rig](https://github.com/dluxio/dluxio/wiki/Player-Rig)
