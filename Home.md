@@ -6,7 +6,7 @@ The goal of this project is to incentivize XR adoption in the best possible way 
 
 It's like that movie Ready Player One, imagine a decentralized Oasis created by you!
 
-The economics of this are possible. By combining WebVR, AR.js, and Steem, we created a platform free for everyone to use that rewards good content with real cryptocurrency you can spend or transfer.
+The economics of this are possible. By combining WebVR, AR.js, and STEEM, we created a platform free for everyone to use that rewards good content with real cryptocurrency you can spend or transfer.
 
 We recognize that in order for vr to take off, its creation needs to reach a point of enabling everyone to participate, so we lowered the barrier to entry as far as we possibly could.
 
