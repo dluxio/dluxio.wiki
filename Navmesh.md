@@ -1,12 +1,27 @@
-# Navmesh—What & Why
+# What & Why
 As the player moves around the world, we must define where the player may and may not go. The best way to achieve high performance is by defining a navmesh.
 
 A navmesh is a simplified version of the floor, and can be used for collision detection with teleportation controls, as well as constraining movement controls.
 
-We will be using Pathfinding, part of A-Frame Extras by Don McCurdy ([GitHub Source](https://github.com/donmccurdy/aframe-extras/tree/master/src/pathfinding))
+We will be using:
+* Pathfinding in A-Frame Extras by Don McCurdy ([GitHub Source](https://github.com/donmccurdy/aframe-extras/tree/master/src/pathfinding))
+* Controls in A-Frame Extras by Don McCurdy ([GitHub Source](https://github.com/donmccurdy/aframe-extras/tree/master/src/controls))
+* A-Frame Teleport Controls by Fernando Serrano ([GitHub Source](https://github.com/fernandojsg/aframe-teleport-controls))
 
 # How to Create a Navmesh
-## In A-Frame
+There are many different ways to create the glTF for your navmesh. Here are some of the workflows we have had success with.
+## Navigation Mesh A-Frame Inspector Plugin
+Don McCurdy's plugin for the A-Frame Inspector allows creating of a navigation mesh from an existing A-Frame scene 
+
+![A-Frame Inspector Plugin Recast](https://user-images.githubusercontent.com/1848368/40598442-a2d92fac-61fc-11e8-9dfe-4de1c56ee6e6.gif)
+
+[GitHub Source](https://github.com/donmccurdy/aframe-inspector-plugin-recast)
+
+1. Create your scene
+2. Use this plugin to create and test a navigation mesh
+3. Export the navigation mesh as a glTF or JSON file
+4. Load the final navigation mesh into your scene as a normal model
+
 
 ## In Tinkercad
 
@@ -14,14 +29,38 @@ We will be using Pathfinding, part of A-Frame Extras by Don McCurdy ([GitHub Sou
 
 See Don McCurdy's post here: [https://medium.com/@donmccurdy/creating-a-nav-mesh-for-a-webvr-scene-b3fdb6bed918](https://medium.com/@donmccurdy/creating-a-nav-mesh-for-a-webvr-scene-b3fdb6bed918)
 
+## With A-Frame Primitives
+
+```html
+<a-scene renderer="gammaOutput: true" background="color: lightblue;">
+
+  <!-- CAMERA -->
+  <a-entity id="rig" movement-controls="constrainToNavMesh: true;">
+    <a-entity camera look-controls="pointerLockEnabled: true;" position="0 1.6 0"></a-entity>
+  </a-entity>
+  
+  <!-- STAGE -->
+  <a-entity scale="0.5 1 1">
+    <a-entity geometry="primitive: plane; height: 10; width: 10;"
+              material="color: indigo; side: double;"
+              rotation="-90 0 0"
+              nav-mesh></a-entity>
+  </a-entity>
+
+</a-scene>
+```
+
 # How to Test a Navmesh
 Go to [https://gltf-viewer.donmccurdy.com](https://gltf-viewer.donmccurdy.com) and drop in your glTF file.
 
 Click on the Performance disclosure triangle to view performance stats. Your navmesh.gltf should achieve 60 fps or higher for smooth performance.
 
 # How to Use a Navmesh
+Now that you have created a navmesh for your scene, you must reference it in your scene. If you're working from a dlux boilerplate, this is as simple as linking to it in the line `<a-entity gltf-model="navmesh.gltf" nav-mesh></a-entity>`.
 
-Now that you have created a navmesh for your scene, you must declare it. You can access the navmesh feature from A-Frame extras (included in dlux boilerplates already):
+If you're not, here are some step-by-step instructions to get navmesh working in A-Frame.
+
+Include A-Frame Extras and Teleport Controls in your head:
 
 ```html
 <html>
@@ -32,17 +71,13 @@ Now that you have created a navmesh for your scene, you must declare it. You can
 
 </head>
 ```
-
-And declare it in your scene using the asset manager, or inline:
-
+Define the navmesh in your scene using the asset manager, or inline:
 ```html
 <body>
   <a-scene>
     <a-entity gltf-model="navmesh.gltf" nav-mesh></a-entity>
 ```
-
 Your player should be set up as a camera rig, with the head being your camera, and look something like this:
-
 ```html
 <a-entity id="rig"
      position="0 0 0"
@@ -62,7 +97,6 @@ Your player should be set up as a camera rig, with the head being your camera, a
 </a-entity>
 </a-scene>
 ```
-
 Finally, you need to add a bit of script for `nav-pointer`. This is already done in dlux.js, and can be added to an existing file, or inline:
 ```html
 <script>
