@@ -1,13 +1,14 @@
-dlux brings dApps as content. This brings a few interesting possibilities and one is "inception apps". If you are here reading this it's very likely you are more technically adept than most... dlux encourages you to share your skills. The following is API to allow users of your dApp to request to post new content to dlux. 
+dlux is the ultimate STEEM blockchain infrastructure. Not only does it publish any type of dApp you can imagine to the chain, it allows those posts to make posts!
 
-Triggering the following code from the XR container will prompt the dApp user to make a steem post.
-```
+The following API allows users of your dApp to request to post new content to dlux: 
+* Triggering the following code from the XR container will prompt the dApp user to make a STEEM post
+```javascript
 window.parent.postMessage({
             'func': 'advPost',
             'message': postData
           }, "*");
 ```
-```
+```javascript
 var postData = {
           title: title, //required
           body: body, //required
