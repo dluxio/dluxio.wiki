@@ -22,15 +22,15 @@ Don McCurdy's plugin for the A-Frame Inspector allows creating of a navigation m
 
 1. Create your scene
 2. Use this plugin to create and test a navigation mesh
-* Add this to the head:
+* Add this to your scene head:
 ```html
 <script src="https://recast-api.donmccurdy.com/aframe-inspector-plugin-recast.js"></script>
 ```
-* Add `inspector-plugin-recast` to the `<a-scene>` tag:
+* Add `inspector-plugin-recast` to your `<a-scene>` tag:
 ```html
 <a-scene inspector-plugin-recast>
 ```
-* Press `Ctl` + `Opt` + `i` to access the inspector
+* Press `Ctl` + `Alt / Opt` + `I` to access the inspector
 * Click `build` to see the mesh
 * Adjust parameters and click `build` until desired mesh is achieved
 3. Export the navigation mesh as a glTF file
