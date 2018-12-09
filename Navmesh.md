@@ -14,18 +14,29 @@ Don McCurdy's plugin for the A-Frame Inspector allows creating of a navigation m
 
 1. Create your scene
 2. Use this plugin to create and test a navigation mesh
-3. Export the navigation mesh as a glTF or JSON file
+* Add this to the head:
+```html
+<script src="https://recast-api.donmccurdy.com/aframe-inspector-plugin-recast.js"></script>
+```
+* Add `inspector-plugin-recast` to the `<a-scene>` tag:
+```html
+<a-scene inspector-plugin-recast>
+```
+* Press `Ctl` + `Opt` + `i` to access the inspector
+* Click `build` to see the mesh
+* Adjust parameters and click `build` until desired mesh is achieved
+3. Export the navigation mesh as a glTF file
 4. Load the final navigation mesh into your scene as a normal model
-
-
 ## In Tinkercad
-
+1. Create your scene
+2. Create a floor for your scene
+* Draw planes (flat, angled, etc) to represent where players can walk
+* Group all planes into one model
+3. Isolate and export only the floor model as OBJ
 ## In Blender
-
 See Don McCurdy's post here: [https://medium.com/@donmccurdy/creating-a-nav-mesh-for-a-webvr-scene-b3fdb6bed918](https://medium.com/@donmccurdy/creating-a-nav-mesh-for-a-webvr-scene-b3fdb6bed918)
-
 ## With A-Frame Primitives
-
+You can make a navigation mesh in A-Frame out of primitives.
 ```html
 <a-scene renderer="gammaOutput: true" background="color: lightblue;">
 
@@ -127,4 +138,4 @@ AFRAME.registerComponent('nav-pointer', {
 </body>
 </html>
 ```
-[Example on Glitch](https://right-volcano.glitch.me)
+[Remix this example on Glitch](https://right-volcano.glitch.me)
