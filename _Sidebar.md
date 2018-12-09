@@ -22,4 +22,5 @@
   - [Voting](https://github.com/dluxio/dluxio/wiki/Voting)
   - [Wallet](https://github.com/dluxio/dluxio/wiki/Wallet)
   - [Economy](https://github.com/dluxio/dluxio/wiki/Economy)
+* [Blockchain Infrastructure](https://github.com/dluxio/dluxio/wiki/Blockchain-Infrastructure)
   - [dlux API](https://github.com/dluxio/dluxio/wiki/dlux-API)
