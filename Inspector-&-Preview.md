@@ -1,4 +1,4 @@
-Click on your app and take it for a test spin.
+Click on your app (right window) to select it.
 
 You can crack it open and look under the hood anytime by pressing:
 
