@@ -1,4 +1,4 @@
-We can think of the camera rig as a body with a camera for the head that looks around, and a body that moves throughout the world.
+We can think of the rig as a body with a camera for the head that looks around, and a body that moves throughout the world.
 
 On a laptop or desktop we can use WASD or the arrow keys to move the body, and the mouse to look around.
 
