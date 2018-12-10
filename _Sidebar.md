@@ -18,6 +18,6 @@
   - [Player Rig](https://github.com/dluxio/dluxio/wiki/Player-Rig)
   - [Navmesh](https://github.com/dluxio/dluxio/wiki/Navmesh)
 * [Blockchain Infrastructure](https://github.com/dluxio/dluxio/wiki/Blockchain-Infrastructure)
-  - [STEEM Wallet](https://github.com/dluxio/dluxio/wiki/Wallet)
+  - [Wallet](https://github.com/dluxio/dluxio/wiki/Wallet)
   - [dlux API](https://github.com/dluxio/dluxio/wiki/dlux-API)
   - [IPFS Uploader](https://github.com/dluxio/dluxio/wiki/IPFS-Uploader)
