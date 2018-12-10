@@ -6,6 +6,7 @@ To setup the player rig, you will need:
 * Controls in A-Frame Extras by Don McCurdy ([GitHub Source](https://github.com/donmccurdy/aframe-extras/tree/master/src/controls))
 * A-Frame Teleport Controls by Fernando Serrano ([GitHub Source](https://github.com/fernandojsg/aframe-teleport-controls))
 * Networked A-Frame by Hayden Lee ([GitHub Source](https://github.com/networked-aframe/networked-aframe))
+* Super Hands by Will Murphy ([GitHub Source](https://github.com/wmurphyrd/aframe-super-hands-component))
 ```html
 <html>
 <head>
