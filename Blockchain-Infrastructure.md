@@ -1,1 +1,1 @@
-# dlux is the ultimate decentralized computer
+dlux is the ultimate decentralized computer
