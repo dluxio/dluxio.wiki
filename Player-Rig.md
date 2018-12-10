@@ -1,5 +1,5 @@
 ### Install
-To setup the player rig, we will need:
+To setup the player rig, you will need:
 * Pathfinding in A-Frame Extras by Don McCurdy ([GitHub Source](https://github.com/donmccurdy/aframe-extras/tree/master/src/pathfinding))
 * Controls in A-Frame Extras by Don McCurdy ([GitHub Source](https://github.com/donmccurdy/aframe-extras/tree/master/src/controls))
 * A-Frame Teleport Controls by Fernando Serrano ([GitHub Source](https://github.com/fernandojsg/aframe-teleport-controls))
@@ -98,5 +98,73 @@ AFRAME.registerComponent('nav-pointer', {
 </html>
 ```
 5. Add Networked A-Frame Templates
+* dlux has Player templates for player and head that generate avatars when users enter rooms
+```html
+<a-entity id="player"
+          movement-controls="constrainToNavMesh: true"
+          position="7 0 -18"
+          networked="template:#player-template;attachTemplateToLocal:true;">
+  <a-entity camera id="head"
+            position="0 1.6 0"
+            look-controls="pointerLockEnabled: true"
+            networked="template:#head-template;attachTemplateToLocal:false;">
+    <a-cursor nav-pointer
+              raycaster="objects: [nav-mesh]"></a-cursor>
+```
+* Templates are defined in `<a-assets>`
+```html
+<a-assets>
 
+<!-- Templates -->
+
+  <!-- Player -->
+  <template id="player-template">
+    <a-entity>
+      <a-entity class="nametag" look-at="#player" text="value: Hello World; align:center;" position="0 2.5 0" rotation="0 180 0" scale="8 8 8">
+      </a-entity>
+    </a-entity>
+  </template>
+
+  <!-- Head -->
+  <template id="head-template">
+    <a-entity class="avatar" networked-audio-source>
+      <a-sphere class="head"
+          color="#ffffff"
+          scale="0.45 0.5 0.4">
+      </a-sphere>
+      <a-entity class="face"
+          position="0 0.05 0">
+        <a-sphere class="eye"
+            color="#efefef"
+            position="0.16 0.1 -0.35"
+            scale="0.12 0.12 0.12">
+          <a-sphere class="pupil"
+              color="#000"
+              position="0 0 -1"
+              scale="0.2 0.2 0.2">
+          </a-sphere>
+        </a-sphere>
+        <a-sphere class="eye"
+            color="#efefef"
+            position="-0.16 0.1 -0.35"
+            scale="0.12 0.12 0.12">
+          <a-sphere class="pupil"
+              color="#000"
+              position="0 0 -1"
+              scale="0.2 0.2 0.2">
+          </a-sphere>
+        </a-sphere>
+      </a-entity>
+    </a-entity>
+  </template>
+
+  <!-- Hand -->
+  <template id="hand-template">
+    <a-entity>
+      <a-box scale="0.1 0.1 0.1"></a-box>
+    </a-entity>
+  </template>
+        
+</a-assets>  
+```
 [Next: Navmesh](https://github.com/dluxio/dluxio/wiki/Navmesh)
