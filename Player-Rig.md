@@ -20,7 +20,7 @@ You can think of the rig as a body that moves throughout the world, and our came
 <a-scene>
   <a-entity gltf-model="navmesh.gltf" nav-mesh></a-entity>
 ```
-2. Use `movement-controls` to do the heavy lifting: Collection of locomotion controls, which can switch between input devices as they become active. Automatically includes the following components:
+2. Use `movement-controls`, a Collection of locomotion controls, which can switch between input devices as they become active. Automatically includes the following components:
     * keyboard-controls: WASD + arrow controls for movement, and more.
     * touch-controls: Touch screen (or Cardboard button) to move forward.
     * gamepad-controls: Gamepad-based rotation and movement.
