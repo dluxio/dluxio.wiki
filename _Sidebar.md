@@ -20,5 +20,4 @@
 * [Blockchain Infrastructure](https://github.com/dluxio/dluxio/wiki/Blockchain-Infrastructure)
   - [STEEM Wallet](https://github.com/dluxio/dluxio/wiki/Wallet)
   - [dlux API](https://github.com/dluxio/dluxio/wiki/dlux-API)
-  - [IPFS Upload](https://github.com/dluxio/dluxio/wiki/IPFS-Upload)
-  - [Economics](https://github.com/dluxio/dluxio/wiki/Economics)
+  - [IPFS Uploader](https://github.com/dluxio/dluxio/wiki/IPFS-Uploader)
