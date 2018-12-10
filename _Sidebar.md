@@ -17,11 +17,7 @@
   - [Environment](https://github.com/dluxio/dluxio/wiki/Environment)
   - [Player Rig](https://github.com/dluxio/dluxio/wiki/Player-Rig)
   - [Navmesh](https://github.com/dluxio/dluxio/wiki/Navmesh)
-* [Steem Integration](https://github.com/dluxio/dluxio/wiki/Steem-Integration)
-  - [Login](https://github.com/dluxio/dluxio/wiki/Login)
-  - [Voting](https://github.com/dluxio/dluxio/wiki/Voting)
-
-  - [Economy](https://github.com/dluxio/dluxio/wiki/Economy)
 * [Blockchain Infrastructure](https://github.com/dluxio/dluxio/wiki/Blockchain-Infrastructure)
   - [STEEM Wallet](https://github.com/dluxio/dluxio/wiki/Wallet)
   - [dlux API](https://github.com/dluxio/dluxio/wiki/dlux-API)
+  - [Economics](https://github.com/dluxio/dluxio/wiki/Economy)
