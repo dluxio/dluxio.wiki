@@ -20,4 +20,4 @@
 * [Blockchain Infrastructure](https://github.com/dluxio/dluxio/wiki/Blockchain-Infrastructure)
   - [STEEM Wallet](https://github.com/dluxio/dluxio/wiki/Wallet)
   - [dlux API](https://github.com/dluxio/dluxio/wiki/dlux-API)
-  - [Economics](https://github.com/dluxio/dluxio/wiki/Economy)
+  - [Economics](https://github.com/dluxio/dluxio/wiki/Economics)
