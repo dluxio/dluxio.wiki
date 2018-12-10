@@ -3,12 +3,14 @@ To setup the player rig, you will need:
 * Pathfinding in A-Frame Extras by Don McCurdy ([GitHub Source](https://github.com/donmccurdy/aframe-extras/tree/master/src/pathfinding))
 * Controls in A-Frame Extras by Don McCurdy ([GitHub Source](https://github.com/donmccurdy/aframe-extras/tree/master/src/controls))
 * A-Frame Teleport Controls by Fernando Serrano ([GitHub Source](https://github.com/fernandojsg/aframe-teleport-controls))
-* Networked A-Frame
+* Networked A-Frame by Hayden Lee ([GitHub Source](https://github.com/networked-aframe/networked-aframe))
 ```html
 <html>
 <head>
 <script src="https://rawgit.com/donmccurdy/aframe-extras/master/dist/aframe-extras.js"></script>
-<script src="https://rawgit.com/fernandojsg/aframe-teleport-controls/master/dist/aframe-teleport-controls.min.js"></script>
+<script src="https://rawgit.com/fernandojsg/aframe-teleport-controls/master/dist/aframe-teleport-controls.min.js">
+<script src="https://unpkg.com/networked-aframe@^0.6.0/dist/networked-aframe.min.js"></script>
+</script>
 </head>
 ```
 ### Setup
