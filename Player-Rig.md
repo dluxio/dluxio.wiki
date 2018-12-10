@@ -1,3 +1,5 @@
+### Built In
+The player rig is pre-configured and ready to go in dlux boilerplates. You don't have to do anything to make it work.
 ### Install
 To setup the player rig, you will need:
 * Pathfinding in A-Frame Extras by Don McCurdy ([GitHub Source](https://github.com/donmccurdy/aframe-extras/tree/master/src/pathfinding))
