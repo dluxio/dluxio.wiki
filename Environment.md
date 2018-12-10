@@ -14,7 +14,7 @@ Install A-Frame Environment Component by Diego Goberna ([GitHub Source](https://
 </head>
 ```
 ### Setup
-You can change the environment to one of the predefined ones.
+Change the environment to any of the predefined ones
 ```html
 <a-scene>
 
