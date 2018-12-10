@@ -175,4 +175,6 @@ AFRAME.registerComponent('nav-pointer', {
         
 </a-assets>  
 ```
+6. Add Super Hands for grabbing
+
 [Next: Navmesh](https://github.com/dluxio/dluxio/wiki/Navmesh)
