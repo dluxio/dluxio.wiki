@@ -28,9 +28,9 @@ Don McCurdy's plugin for the A-Frame Inspector allows creating of a navigation m
 ```
 * Add `inspector-plugin-recast` to your `<a-scene>` tag:
 ```html
-<a-scene inspector-plugin-recast>
+<a-scene inspector-plugin-recast> ...
 ```
-* Press `Ctl` + `Alt / Opt` + `I` to access the inspector
+* Press `Ctl` + `Alt` + `I` to access the inspector
 * Click `Build` to see the mesh
 * Adjust parameters and click `Build` until desired mesh is achieved
 3. Export the navigation mesh as a glTF file
