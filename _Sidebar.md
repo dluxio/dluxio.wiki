@@ -1,6 +1,6 @@
 * [Home](https://github.com/dluxio/dluxio/wiki)
 * [Getting Started](https://github.com/dluxio/dluxio/wiki/Getting-Started)
-  - [dlux IDE](https://github.com/dluxio/dluxio/wiki/dlux-IDE)
+  - [dlux web-based IDE](https://github.com/dluxio/dluxio/wiki/dlux-IDE)
   - [IPFS Storage](https://github.com/dluxio/dluxio/wiki/IPFS-Storage)
   - [Update Your dApp](https://github.com/dluxio/dluxio/wiki/Update-Your-dApp)
   - [Inspector & Preview](https://github.com/dluxio/dluxio/wiki/Inspector-&-Preview)
