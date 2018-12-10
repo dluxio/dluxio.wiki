@@ -14,17 +14,18 @@ To setup the player rig, you will need:
 ### Setup
 You can think of the rig as a body that moves throughout the world, and our camera as the head for that body.
 
-1. Use `movement-controls` to do the heavy lifting: Collection of locomotion controls, which can switch between input devices as they become active. Automatically includes the following components:
-    * keyboard-controls: WASD + arrow controls for movement, and more.
-    * touch-controls: Touch screen (or Cardboard button) to move forward.
-    * gamepad-controls: Gamepad-based rotation and movement.
-    * trackpad-controls: Trackpad-based movement.
-
-2. Use `nav-mesh` to constrain movement of the player
+1. Use `nav-mesh` to constrain movement of the player
 ```html
 <body>
 <a-scene>
   <a-entity gltf-model="navmesh.gltf" nav-mesh></a-entity>
+```
+2. Use `movement-controls` to do the heavy lifting: Collection of locomotion controls, which can switch between input devices as they become active. Automatically includes the following components:
+    * keyboard-controls: WASD + arrow controls for movement, and more.
+    * touch-controls: Touch screen (or Cardboard button) to move forward.
+    * gamepad-controls: Gamepad-based rotation and movement.
+    * trackpad-controls: Trackpad-based movement.
+```html
   <a-entity id="rig"
       position="0 0 0"
       movement-controls="constrainToNavMesh: true">
@@ -44,6 +45,8 @@ You can think of the rig as a body that moves throughout the world, and our came
 ```html
 <body>
 <a-scene>
+  <a-entity gltf-model="navmesh.gltf" nav-mesh></a-entity>
+
   <a-entity id="rig"
       position="0 0 0"
       movement-controls="constrainToNavMesh: true">
