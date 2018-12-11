@@ -7,4 +7,4 @@ We consider WebXR to be based on THREEjs including:
 
 In the future, the WebXR Device API will be available, and will integrate ARKit and ARCore with WebVR.
 
-[Next: Player Rig](https://github.com/dluxio/dluxio/wiki/Player-Rig)
+[Next: Environment](https://github.com/dluxio/dluxio/wiki/Environment)
