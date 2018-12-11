@@ -10,7 +10,7 @@
   - [Images](https://github.com/dluxio/dluxio/wiki/Images)
   - [Videos](https://github.com/dluxio/dluxio/wiki/Videos)
   - [Models & Textures](https://github.com/dluxio/dluxio/wiki/Models-&-Textures)
-  - [Audio](https://github.com/dluxio/dluxio/wiki/Music-&-Sound-FX)
+  - [Audio](https://github.com/dluxio/dluxio/wiki/Audio)
   - [Shape Geometries](https://github.com/dluxio/dluxio/wiki/Shape-Geometries)
   - [Text](https://github.com/dluxio/dluxio/wiki/Text)
 * [Components](https://github.com/dluxio/dluxio/wiki/Components)
