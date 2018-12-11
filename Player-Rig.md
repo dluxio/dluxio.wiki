@@ -14,6 +14,8 @@ If you are starting from scratch and would like to build the player rig, you wil
 <script src="https://rawgit.com/donmccurdy/aframe-extras/master/dist/aframe-extras.js"></script>
 <script src="https://rawgit.com/fernandojsg/aframe-teleport-controls/master/dist/aframe-teleport-controls.min.js"></script>
 <script src="https://unpkg.com/networked-aframe@^0.6.0/dist/networked-aframe.min.js"></script>
+<script src="https://unpkg.com/aframe-aabb-collider-component@^2.2.1/dist/aframe-aabb-collider-component.min.js"></script>
+
 </script>
 </head>
 ```
@@ -63,17 +65,15 @@ You can think of the rig as a body that moves throughout the world, and our came
           raycaster="objects: [nav-mesh]"></a-cursor>
     </a-entity>
     <a-entity laser-controls="hand: left;"
-      teleport-controls="button: trigger; collision-entities: [nav-mesh]; cameraRig: #rig; teleportOrigin: [camera];">
-    </a-entity>
+      teleport-controls="button: trigger; collision-entities: [nav-mesh]; cameraRig: #rig; teleportOrigin: [camera];"></a-entity>
     <a-entity laser-controls="hand: right;"
-      teleport-controls="button: trigger; collision-entities: [nav-mesh]; cameraRig: #rig; teleportOrigin: [camera];" >
-    </a-entity>
+      teleport-controls="button: trigger; collision-entities: [nav-mesh]; cameraRig: #rig; teleportOrigin: [camera];" ></a-entity>
   </a-entity>
 </a-scene>
 </body>
 </html>
 ```
-4. Include the script for `nav-pointer` in the head
+* Include the script for `nav-pointer` in the head
 ```html
 <head>
 ...
@@ -106,20 +106,7 @@ AFRAME.registerComponent('nav-pointer', {
 </script>
 </head>
 ```
-5. Add Networked A-Frame Templates
-* dlux has Player templates for player and head that generate avatars when users enter rooms
-```html
-<a-entity id="player"
-          movement-controls="constrainToNavMesh: true"
-          position="7 0 -18"
-          networked="template:#player-template;attachTemplateToLocal:true;">
-  <a-entity camera id="head"
-            position="0 1.6 0"
-            look-controls="pointerLockEnabled: true"
-            networked="template:#head-template;attachTemplateToLocal:false;">
-    <a-cursor nav-pointer
-              raycaster="objects: [nav-mesh]"></a-cursor>
-```
+4. Define Networked A-Frame Templates
 * Templates are defined in `<a-assets>`
 ```html
 <a-assets>
@@ -176,6 +163,33 @@ AFRAME.registerComponent('nav-pointer', {
         
 </a-assets>  
 ```
+* declare templates on the player rig
+```html
+<a-entity id="player"
+          movement-controls="constrainToNavMesh: true"
+          position="7 0 -18"
+          networked="template:#player-template;attachTemplateToLocal:true;">
+  <a-entity camera id="head"
+            position="0 1.6 0"
+            look-controls="pointerLockEnabled: true"
+            networked="template:#head-template;attachTemplateToLocal:false;">
+```
+5. Add AABB Collider to the controls
+```html
+<a-entity laser-controls="hand: left;"
+          aabb-collider="objects: .box"
+          teleport-controls="button: trigger; collision-entities: [nav-mesh]; cameraRig: #rig; teleportOrigin: [camera];"></a-entity>
+ <a-entity laser-controls="hand: right;"
+           aabb-collider="objects: .box"
+           teleport-controls="button: trigger; collision-entities: [nav-mesh]; cameraRig: #rig; teleportOrigin: [camera];" ></a-entity>
+```
 6. Add Super Hands for grabbing
-
+<a-entity laser-controls="hand: left;"
+          aabb-collider="objects: .box"
+          sphere-collider="objects: a-box" super-hands
+          teleport-controls="button: trigger; collision-entities: [nav-mesh]; cameraRig: #rig; teleportOrigin: [camera];"></a-entity>
+ <a-entity laser-controls="hand: right;"
+           aabb-collider="objects: .box"
+           sphere-collider="objects: a-box" super-hands
+           teleport-controls="button: trigger; collision-entities: [nav-mesh]; cameraRig: #rig; teleportOrigin: [camera];" ></a-entity>
 [Next: Navmesh](https://github.com/dluxio/dluxio/wiki/Navmesh)
