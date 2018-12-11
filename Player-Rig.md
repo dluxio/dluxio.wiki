@@ -102,6 +102,7 @@ AFRAME.registerComponent('nav-pointer', {
     });
   }
 });
+</script>
 </head>
 ```
 5. Add Networked A-Frame Templates
