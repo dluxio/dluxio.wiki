@@ -106,7 +106,7 @@ AFRAME.registerComponent('nav-pointer', {
 </script>
 </head>
 ```
-4. Define Networked A-Frame Templates
+4. Add Networked A-Frame Templates
 * Templates are defined in `<a-assets>`
 ```html
 <a-assets>
@@ -174,16 +174,15 @@ AFRAME.registerComponent('nav-pointer', {
             look-controls="pointerLockEnabled: true"
             networked="template:#head-template;attachTemplateToLocal:false;">
 ```
-5. Add AABB Collider to the controls
+5. Add AABB Collider to the player
 ```html
-<a-entity laser-controls="hand: left;"
+<a-entity id="player"
+          movement-controls="constrainToNavMesh: true"
+          position="7 0 -18"
           aabb-collider="objects: .box"
-          teleport-controls="button: trigger; collision-entities: [nav-mesh]; cameraRig: #rig; teleportOrigin: [camera];"></a-entity>
- <a-entity laser-controls="hand: right;"
-           aabb-collider="objects: .box"
-           teleport-controls="button: trigger; collision-entities: [nav-mesh]; cameraRig: #rig; teleportOrigin: [camera];" ></a-entity>
+          networked="template:#player-template;attachTemplateToLocal:true;">
 ```
-6. Add Super Hands for grabbing
+6. Add Super Hands to the controls
 ```html
 <a-entity laser-controls="hand: left;"
           aabb-collider="objects: .box"
