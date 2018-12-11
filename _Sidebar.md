@@ -21,7 +21,7 @@
   - [AR Marker](https://github.com/dluxio/dluxio/wiki/AR-Marker)
   - [AR Marker-Less](https://github.com/dluxio/dluxio/wiki/AR-Marker-Less)
 * [Blockchain Infrastructure](https://github.com/dluxio/dluxio/wiki/Blockchain-Infrastructure)
-  - [Wallet](https://github.com/dluxio/dluxio/wiki/Wallet)
+  - [Crypto Wallet](https://github.com/dluxio/dluxio/wiki/Wallet)
   - [Smart Token](https://github.com/dluxio/dluxio/wiki/Smart-Token)
   - [Encrypted Relay](https://github.com/dluxio/dluxio/wiki/Encrypted-Relay)
   - [IPFS Gateway](https://github.com/dluxio/dluxio/wiki/IPFS-Gateway)
