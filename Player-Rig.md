@@ -185,12 +185,10 @@ AFRAME.registerComponent('nav-pointer', {
 6. Add Super Hands to the controls
 ```html
 <a-entity laser-controls="hand: left;"
-          aabb-collider="objects: .box"
           sphere-collider="objects: a-box" super-hands
           teleport-controls="button: trigger; collision-entities: [nav-mesh]; cameraRig: #rig; teleportOrigin: [camera];">
 </a-entity>
 <a-entity laser-controls="hand: right;"
-          aabb-collider="objects: .box"
           sphere-collider="objects: a-box" super-hands
           teleport-controls="button: trigger; collision-entities: [nav-mesh]; cameraRig: #rig; teleportOrigin: [camera];" >
 </a-entity>
