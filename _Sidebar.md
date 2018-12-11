@@ -17,6 +17,7 @@
   - [Environment](https://github.com/dluxio/dluxio/wiki/Environment)
   - [Player Rig](https://github.com/dluxio/dluxio/wiki/Player-Rig)
   - [Navmesh](https://github.com/dluxio/dluxio/wiki/Navmesh)
+  - [Controls](https://github.com/dluxio/dluxio/wiki/Controls)
 * [Blockchain Infrastructure](https://github.com/dluxio/dluxio/wiki/Blockchain-Infrastructure)
   - [Wallet](https://github.com/dluxio/dluxio/wiki/Wallet)
   - [dlux API](https://github.com/dluxio/dluxio/wiki/dlux-API)
