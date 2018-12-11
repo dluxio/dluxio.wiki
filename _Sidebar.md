@@ -13,7 +13,7 @@
   - [Text](https://github.com/dluxio/dluxio/wiki/Text)
   - [Shapes](https://github.com/dluxio/dluxio/wiki/Shapes)
   - [Models+Textures](https://github.com/dluxio/dluxio/wiki/Models)
-* [XR Components](https://github.com/dluxio/dluxio/wiki/Components)
+* [XR Components](https://github.com/dluxio/dluxio/wiki/XR-Components)
   - [Environment](https://github.com/dluxio/dluxio/wiki/Environment)
   - [Navmesh](https://github.com/dluxio/dluxio/wiki/Navmesh)
   - [Player Rig](https://github.com/dluxio/dluxio/wiki/Player-Rig)
