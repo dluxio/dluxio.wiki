@@ -22,4 +22,4 @@ Change the environment to any of the predefined ones
 
 </a-scene>
 ```
-[Next: Player Rig](https://github.com/dluxio/dluxio/wiki/Player-Rig)
+[Next: Navmesh](https://github.com/dluxio/dluxio/wiki/Navmesh)
