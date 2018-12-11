@@ -24,6 +24,6 @@
   - [Wallet](https://github.com/dluxio/dluxio/wiki/Wallet)
   - [Smart Token](https://github.com/dluxio/dluxio/wiki/Smart-Token)
   - [Encrypted Relay](https://github.com/dluxio/dluxio/wiki/Encrypted-Relay)
-  - [IPFS Uploader](https://github.com/dluxio/dluxio/wiki/IPFS-Uploader)
+  - [IPFS Gateway](https://github.com/dluxio/dluxio/wiki/IPFS-Gateway)
   - [Witness Node](https://github.com/dluxio/dluxio/wiki/Witness-Node)
   - [dlux API](https://github.com/dluxio/dluxio/wiki/dlux-API)
