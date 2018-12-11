@@ -1,11 +1,12 @@
 ### Built In
-The player rig is pre-configured and ready to go in dlux boilerplates. You don't have to do anything to make it work.
+The player rig is pre-configured and ready to go in dlux boilerplates. You don't need to do anything to make it work.
 ### Install
-To setup the player rig, you will need:
+If you are starting from scratch and would like to build the player rig, you will need:
 * Pathfinding in A-Frame Extras by Don McCurdy ([GitHub Source](https://github.com/donmccurdy/aframe-extras/tree/master/src/pathfinding))
 * Controls in A-Frame Extras by Don McCurdy ([GitHub Source](https://github.com/donmccurdy/aframe-extras/tree/master/src/controls))
 * A-Frame Teleport Controls by Fernando Serrano ([GitHub Source](https://github.com/fernandojsg/aframe-teleport-controls))
 * Networked A-Frame by Hayden Lee ([GitHub Source](https://github.com/networked-aframe/networked-aframe))
+* A-Frame AABB Collider by Kevin NGO ([GitHub Source](https://github.com/supermedium/superframe/tree/master/components/aabb-collider))
 * Super Hands by Will Murphy ([GitHub Source](https://github.com/wmurphyrd/aframe-super-hands-component))
 ```html
 <html>
