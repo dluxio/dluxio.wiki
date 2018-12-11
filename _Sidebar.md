@@ -22,5 +22,6 @@
 * [Blockchain Infrastructure](https://github.com/dluxio/dluxio/wiki/Blockchain-Infrastructure)
   - [Smart Token](https://github.com/dluxio/dluxio/wiki/Smart-Token)
   - [Wallet](https://github.com/dluxio/dluxio/wiki/Wallet)
+  - [Encrypted Relay](https://github.com/dluxio/dluxio/wiki/Encrypted-Relay)
   - [dlux API](https://github.com/dluxio/dluxio/wiki/dlux-API)
   - [IPFS Uploader](https://github.com/dluxio/dluxio/wiki/IPFS-Uploader)
