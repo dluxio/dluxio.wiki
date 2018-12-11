@@ -1,6 +1,6 @@
 The 3D world of dlux is built using WebXR.
 
-We consider WebXR to be based on THREEjs including:
+We consider WebXR to be based on THREE.js including:
 * A-Frame, an HTML implementation of WebVR
 * ARjs, marker-based AR for A-Frame
 * WebVR-Polyfill, markerless AR built on WebVR
