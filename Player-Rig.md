@@ -5,7 +5,7 @@ If you are starting from scratch and would like to build the player rig, you wil
 * Pathfinding in A-Frame Extras by Don McCurdy ([GitHub Source](https://github.com/donmccurdy/aframe-extras/tree/master/src/pathfinding))
 * Controls in A-Frame Extras by Don McCurdy ([GitHub Source](https://github.com/donmccurdy/aframe-extras/tree/master/src/controls))
 * A-Frame Teleport Controls by Fernando Serrano ([GitHub Source](https://github.com/fernandojsg/aframe-teleport-controls))
-* A-Frame AABB Collider by Kevin NGO ([GitHub Source](https://github.com/supermedium/superframe/tree/master/components/aabb-collider))
+* A-Frame AABB Collider by Kevin Ngo ([GitHub Source](https://github.com/supermedium/superframe/tree/master/components/aabb-collider))
 * Super Hands by Will Murphy ([GitHub Source](https://github.com/wmurphyrd/aframe-super-hands-component))
 * Networked A-Frame by Hayden Lee ([GitHub Source](https://github.com/networked-aframe/networked-aframe))
 ```html
