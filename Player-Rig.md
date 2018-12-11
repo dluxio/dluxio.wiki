@@ -19,7 +19,7 @@ If you are starting from scratch and would like to build the player rig, you wil
 </head>
 ```
 ### Setup
-You can think of the player as a body that moves throughout the world, that has a camera for a head.
+You can think of the player as a body that moves throughout the world and has a camera for a head.
 
 1. Use `nav-mesh` to constrain movement of the player
 ```html
