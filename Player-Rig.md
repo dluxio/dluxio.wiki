@@ -184,12 +184,16 @@ AFRAME.registerComponent('nav-pointer', {
            teleport-controls="button: trigger; collision-entities: [nav-mesh]; cameraRig: #rig; teleportOrigin: [camera];" ></a-entity>
 ```
 6. Add Super Hands for grabbing
+```html
 <a-entity laser-controls="hand: left;"
           aabb-collider="objects: .box"
           sphere-collider="objects: a-box" super-hands
-          teleport-controls="button: trigger; collision-entities: [nav-mesh]; cameraRig: #rig; teleportOrigin: [camera];"></a-entity>
- <a-entity laser-controls="hand: right;"
-           aabb-collider="objects: .box"
-           sphere-collider="objects: a-box" super-hands
-           teleport-controls="button: trigger; collision-entities: [nav-mesh]; cameraRig: #rig; teleportOrigin: [camera];" ></a-entity>
+          teleport-controls="button: trigger; collision-entities: [nav-mesh]; cameraRig: #rig; teleportOrigin: [camera];">
+</a-entity>
+<a-entity laser-controls="hand: right;"
+          aabb-collider="objects: .box"
+          sphere-collider="objects: a-box" super-hands
+          teleport-controls="button: trigger; collision-entities: [nav-mesh]; cameraRig: #rig; teleportOrigin: [camera];" >
+</a-entity>
+```
 [Next: Navmesh](https://github.com/dluxio/dluxio/wiki/Navmesh)
