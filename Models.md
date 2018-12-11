@@ -8,4 +8,4 @@ To upload a model, change the extension to .txt and upload it to globalupload.io
 
 Add the hash to the asset manager.
 
-[Next: Audio](https://github.com/dluxio/dluxio/wiki/Music-&-Sound-FX)
+[Next: Audio](https://github.com/dluxio/dluxio/wiki/Audio)
