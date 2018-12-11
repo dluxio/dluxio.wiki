@@ -72,9 +72,10 @@ You can think of the rig as a body that moves throughout the world, and our came
 </body>
 </html>
 ```
-4. Include script for `nav-pointer`
+4. Include the script for `nav-pointer` in the head
 ```html
-</a-scene>
+<head>
+...
 <script>
 AFRAME.registerComponent('nav-pointer', {
   init: function () {
@@ -101,9 +102,7 @@ AFRAME.registerComponent('nav-pointer', {
     });
   }
 });
-</script>
-</body>
-</html>
+</head>
 ```
 5. Add Networked A-Frame Templates
 * dlux has Player templates for player and head that generate avatars when users enter rooms
