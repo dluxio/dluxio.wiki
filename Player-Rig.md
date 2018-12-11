@@ -2,8 +2,8 @@
 The player rig is pre-configured and ready to go in dlux boilerplates. You don't need to do anything to make it work.
 ### Install
 If you are starting from scratch and would like to build the player rig, you will need:
-* Pathfinding in A-Frame Extras by Don McCurdy ([GitHub Source](https://github.com/donmccurdy/aframe-extras/tree/master/src/pathfinding))
 * Controls in A-Frame Extras by Don McCurdy ([GitHub Source](https://github.com/donmccurdy/aframe-extras/tree/master/src/controls))
+* Pathfinding in A-Frame Extras by Don McCurdy ([GitHub Source](https://github.com/donmccurdy/aframe-extras/tree/master/src/pathfinding))
 * A-Frame Teleport Controls by Fernando Serrano ([GitHub Source](https://github.com/fernandojsg/aframe-teleport-controls))
 * A-Frame AABB Collider by Kevin Ngo ([GitHub Source](https://github.com/supermedium/superframe/tree/master/components/aabb-collider))
 * Super Hands by Will Murphy ([GitHub Source](https://github.com/wmurphyrd/aframe-super-hands-component))
@@ -21,18 +21,14 @@ If you are starting from scratch and would like to build the player rig, you wil
 ### Setup
 You can think of the player as a body that moves throughout the world and has a camera for a head.
 
-1. Use `nav-mesh` to create a floor for the player and constrain movement. This is covered in detail here: [Navmesh](https://github.com/dluxio/dluxio/wiki/Navmesh)
-```html
-<body>
-<a-scene>
-  <a-entity gltf-model="navmesh.gltf" nav-mesh></a-entity>
-```
-2. Use `movement-controls`, a Collection of locomotion controls, which can switch between input devices as they become active. Automatically includes the following components:
+1. Use `movement-controls`, a Collection of locomotion controls, which can switch between input devices as they become active. Automatically includes the following components:
     * keyboard-controls: WASD + arrow controls for movement, and more.
     * touch-controls: Touch screen (or Cardboard button) to move forward.
     * gamepad-controls: Gamepad-based rotation and movement.
     * trackpad-controls: Trackpad-based movement.
 ```html
+<body>
+<a-scene>
   <a-entity id="player"
       position="0 0 0"
       movement-controls="constrainToNavMesh: true">
@@ -48,7 +44,13 @@ You can think of the player as a body that moves throughout the world and has a 
 </body>
 </html>
 ```
-3. Add support for controllers for Oculus Rift, HTC Vive, and Gear VR with `laser-controls` and `teleport-controls`
+2. Create a floor for the player using `nav-mesh`, covered in detail here: [Navmesh](https://github.com/dluxio/dluxio/wiki/Navmesh)
+```html
+<a-scene>
+  <a-entity gltf-model="navmesh.gltf" nav-mesh></a-entity>
+  ...
+```
+3. Add controller support for Oculus Rift, HTC Vive, and Gear VR with `laser-controls` and `teleport-controls`
 ```html
 <body>
 <a-scene>
