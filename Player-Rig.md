@@ -112,7 +112,6 @@ AFRAME.registerComponent('nav-pointer', {
           position="7 0 -18"
           aabb-collider="objects: .box"
           networked="template:#player-template;attachTemplateToLocal:true;">
-</a-entity>
 ```
 5. Add Super Hands to the controls to grab (in this case primitives `a-box`)
 ```html
