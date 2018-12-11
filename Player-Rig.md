@@ -5,9 +5,9 @@ If you are starting from scratch and would like to build the player rig, you wil
 * Pathfinding in A-Frame Extras by Don McCurdy ([GitHub Source](https://github.com/donmccurdy/aframe-extras/tree/master/src/pathfinding))
 * Controls in A-Frame Extras by Don McCurdy ([GitHub Source](https://github.com/donmccurdy/aframe-extras/tree/master/src/controls))
 * A-Frame Teleport Controls by Fernando Serrano ([GitHub Source](https://github.com/fernandojsg/aframe-teleport-controls))
-* Networked A-Frame by Hayden Lee ([GitHub Source](https://github.com/networked-aframe/networked-aframe))
 * A-Frame AABB Collider by Kevin NGO ([GitHub Source](https://github.com/supermedium/superframe/tree/master/components/aabb-collider))
 * Super Hands by Will Murphy ([GitHub Source](https://github.com/wmurphyrd/aframe-super-hands-component))
+* Networked A-Frame by Hayden Lee ([GitHub Source](https://github.com/networked-aframe/networked-aframe))
 ```html
 <html>
 <head>
@@ -33,10 +33,10 @@ You can think of the rig as a body that moves throughout the world, and our came
     * gamepad-controls: Gamepad-based rotation and movement.
     * trackpad-controls: Trackpad-based movement.
 ```html
-  <a-entity id="rig"
+  <a-entity id="player"
       position="0 0 0"
       movement-controls="constrainToNavMesh: true">
-    <a-entity camera
+    <a-entity camera id="head"
         position="0 1.6 0"
         look-controls="pointerLockEnabled: true">
       <a-cursor nav-pointer
@@ -54,10 +54,10 @@ You can think of the rig as a body that moves throughout the world, and our came
 <a-scene>
   <a-entity gltf-model="navmesh.gltf" nav-mesh></a-entity>
 
-  <a-entity id="rig"
+  <a-entity id="player"
       position="0 0 0"
       movement-controls="constrainToNavMesh: true">
-    <a-entity camera
+    <a-entity camera id="head"
         position="0 1.6 0"
         look-controls="pointerLockEnabled: true">
       <a-cursor nav-pointer
@@ -72,7 +72,7 @@ You can think of the rig as a body that moves throughout the world, and our came
 </body>
 </html>
 ```
-* Include the script for `nav-pointer` in the head
+* Include the script for `nav-pointer` in the page head
 ```html
 <head>
 ...
@@ -105,7 +105,26 @@ AFRAME.registerComponent('nav-pointer', {
 </script>
 </head>
 ```
-4. Add Networked A-Frame Templates
+4. Add AABB Collider to the player to collide (in this case the class `.box`)
+```html
+<a-entity id="player"
+          movement-controls="constrainToNavMesh: true"
+          position="7 0 -18"
+          aabb-collider="objects: .box"
+          networked="template:#player-template;attachTemplateToLocal:true;">
+```
+5. Add Super Hands to the controls to grab (in this case primitives `a-box`)
+```html
+<a-entity laser-controls="hand: left;"
+          sphere-collider="objects: a-box" super-hands
+          teleport-controls="button: trigger; collision-entities: [nav-mesh]; cameraRig: #rig; teleportOrigin: [camera];">
+</a-entity>
+<a-entity laser-controls="hand: right;"
+          sphere-collider="objects: a-box" super-hands
+          teleport-controls="button: trigger; collision-entities: [nav-mesh]; cameraRig: #rig; teleportOrigin: [camera];" >
+</a-entity>
+```
+6. Add Networked A-Frame Templates
 * Templates are defined in `<a-assets>`
 ```html
 <a-assets>
@@ -172,24 +191,5 @@ AFRAME.registerComponent('nav-pointer', {
             position="0 1.6 0"
             look-controls="pointerLockEnabled: true"
             networked="template:#head-template;attachTemplateToLocal:false;">
-```
-5. Add AABB Collider to the player
-```html
-<a-entity id="player"
-          movement-controls="constrainToNavMesh: true"
-          position="7 0 -18"
-          aabb-collider="objects: .box"
-          networked="template:#player-template;attachTemplateToLocal:true;">
-```
-6. Add Super Hands to the controls
-```html
-<a-entity laser-controls="hand: left;"
-          sphere-collider="objects: a-box" super-hands
-          teleport-controls="button: trigger; collision-entities: [nav-mesh]; cameraRig: #rig; teleportOrigin: [camera];">
-</a-entity>
-<a-entity laser-controls="hand: right;"
-          sphere-collider="objects: a-box" super-hands
-          teleport-controls="button: trigger; collision-entities: [nav-mesh]; cameraRig: #rig; teleportOrigin: [camera];" >
-</a-entity>
 ```
 [Next: Navmesh](https://github.com/dluxio/dluxio/wiki/Navmesh)
