@@ -7,7 +7,7 @@ We offer one-click publishing to the Steem blockchain in a monetizable vessel th
 ![dlux block diagram](https://ipfs.io/ipfs/QmdgKmBX2pRSdd3Pq9YJw6PLSNvxd1uhDBkDrUFbfjotAQ)
 
 ## dlux.io Wallet & Sandbox
-* ### `steem-state` Token Economy
+* ### Smart Tokens
 * ### Cryptographic Transactions
 * ### Asset Storage, Exchange, Licensing
 * ### JSON Smart Contracts
@@ -19,7 +19,10 @@ We offer one-click publishing to the Steem blockchain in a monetizable vessel th
 * ### Pinning Service
 * ### Public Node
 * ### Serve Custom Data
-
+## Third Party APIs
+* ### Reticulum VR Chat rooms
+* ### WebRTC
+* ### Turn Server
 We also have functionality built into the vr and ar scenes themselves, so for the first time people can interact with the blockchain from inside another reality.
 
 dApp's will also have the ability to utilize our IPFS infrastructure to host data from user apps. Allowing dApps to be built with no upfront infrastructure cost.
