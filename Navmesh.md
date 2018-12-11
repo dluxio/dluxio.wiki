@@ -153,3 +153,5 @@ AFRAME.registerComponent('nav-pointer', {
 </html>
 ```
 [Remix this example on Glitch](https://right-volcano.glitch.me)
+
+[Next: Player Rig](https://github.com/dluxio/dluxio/wiki/Player-Rig)
