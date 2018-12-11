@@ -20,6 +20,7 @@
   - [Controls](https://github.com/dluxio/dluxio/wiki/Controls)
   - [AR Marker](https://github.com/dluxio/dluxio/wiki/AR-Marker)
 * [Blockchain Infrastructure](https://github.com/dluxio/dluxio/wiki/Blockchain-Infrastructure)
-  - [STEEM Wallet](https://github.com/dluxio/dluxio/wiki/Wallet)
+  - [Smart Token](https://github.com/dluxio/dluxio/wiki/Smart-Token)
+  - [Wallet](https://github.com/dluxio/dluxio/wiki/Wallet)
   - [dlux API](https://github.com/dluxio/dluxio/wiki/dlux-API)
   - [IPFS Uploader](https://github.com/dluxio/dluxio/wiki/IPFS-Uploader)
