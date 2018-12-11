@@ -194,4 +194,4 @@ AFRAME.registerComponent('nav-pointer', {
             look-controls="pointerLockEnabled: true"
             networked="template:#head-template;attachTemplateToLocal:false;">
 ```
-[Next: Navmesh](https://github.com/dluxio/dluxio/wiki/Navmesh)
+[Next: Controls](https://github.com/dluxio/dluxio/wiki/Controls)
