@@ -26,3 +26,5 @@ var postData = {
         }
 ```
 On the user's side a few items will be added to this data, such as the dlux main app and dlux beneficiary information as well as an "attorney" so users will be able to see which users dApp helped them make a this post.
+
+[Return: Home](https://github.com/dluxio/dluxio/wiki)
