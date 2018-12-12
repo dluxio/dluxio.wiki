@@ -2,4 +2,4 @@
 
 Depreciated, but useful marker less AR. It is an effort to unify ARKit and ARCore with WebVR. A few of the examples run in mobile Safari, but the best results are in Mozilla's XR Browser (native iOS app).
 
-[Next: Blockchain Infrastructure](https://github.com/dluxio/dluxio/wiki/Blockchain-Infrastructure)
+[Next: UI Overlay](https://github.com/dluxio/dluxio/wiki/UI-Overlay)
