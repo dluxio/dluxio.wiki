@@ -7,4 +7,7 @@ dlux smart tokens will issue new tokens from the interest pool to dlux content b
 ## `steem-state` ([GitHub Source](https://github.com/nicholas-2/steem-state))
 dlux Smart Tokens are built on `steem-state`
 
+## [dlux Open Token](https://github.com/dluxio/dlux_open_token)
+
+
 [Next: Encrypted Relay](https://github.com/dluxio/dluxio/wiki/Encrypted-Relay)
