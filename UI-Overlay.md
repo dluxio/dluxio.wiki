@@ -6,6 +6,4 @@ This overlay has all the same blockchain functionality as the XR layer, and can 
 
 You can even use the UI Overlay without an XR canvas.
 
-[Next: XR Overlay](https://github.com/dluxio/dluxio/wiki/XR-Overlay)
-
 [Next: 2D dApps](https://github.com/dluxio/dluxio/wiki/2D-dApps)
