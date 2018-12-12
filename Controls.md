@@ -176,3 +176,4 @@ AFRAME.registerComponent('touch-rotation-controls', {
 
 	});
 ```
+[Next: AR Marker](https://github.com/dluxio/dluxio/wiki/AR-Marker)
