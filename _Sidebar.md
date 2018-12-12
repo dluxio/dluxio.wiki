@@ -6,7 +6,7 @@
   - [Inspector+Preview](https://github.com/dluxio/dluxio/wiki/Inspector-&-Preview)
   - [Publish dApp](https://github.com/dluxio/dluxio/wiki/Publish-Your-dApp)
   - [Edit Post](https://github.com/dluxio/dluxio/wiki/Edit-STEEM-Post)
-* [WebXR]
+* [WebXR](https://github.com/dluxio/dluxio/wiki/WebXR)
   - [Assets](https://github.com/dluxio/dluxio/wiki/Assets)
     - [Images](https://github.com/dluxio/dluxio/wiki/Images)
     - [Videos](https://github.com/dluxio/dluxio/wiki/Videos)
@@ -22,7 +22,7 @@
     - [AR Marker](https://github.com/dluxio/dluxio/wiki/AR-Marker)
     - [AR Marker-Less](https://github.com/dluxio/dluxio/wiki/AR-Marker-Less)
     - [UI Overlay](https://github.com/dluxio/dluxio/wiki/UI-Overlay)
-* [2D Web Apps](https://github.com/dluxio/dluxio/wiki/2D-dApps)
+* [Web2D](https://github.com/dluxio/dluxio/wiki/2D-dApps)
 * [Blockchain Infrastructure](https://github.com/dluxio/dluxio/wiki/Blockchain-Infrastructure)
   - [Crypto Wallet](https://github.com/dluxio/dluxio/wiki/Crypto-Wallet)
   - [Smart Token](https://github.com/dluxio/dluxio/wiki/Smart-Token)
