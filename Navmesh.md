@@ -13,7 +13,7 @@ Navmesh comes built into dlux boilerplates, and should be updated as the scene c
 
 # How to Create a Navmesh
 There are many different ways to create the glTF for your navmesh. Here are some of the workflows we have had success with.
-### Navigation Mesh A-Frame Inspector Plugin
+## Navigation Mesh A-Frame Inspector Plugin
 Don McCurdy's plugin for the A-Frame Inspector allows creating of a navigation mesh from an existing A-Frame scene 
 
 ![A-Frame Inspector Plugin Recast](https://user-images.githubusercontent.com/1848368/40598442-a2d92fac-61fc-11e8-9dfe-4de1c56ee6e6.gif)
@@ -35,7 +35,7 @@ Don McCurdy's plugin for the A-Frame Inspector allows creating of a navigation m
 * Adjust parameters and click `Build` until desired mesh is achieved
 3. Export the navigation mesh as a glTF file
 4. Load the final navigation mesh into your scene as a normal model
-### In Tinkercad
+## In Tinkercad
 1. Create your scene
 2. Create a _seperate_ floor model for your scene, this will be invisible later
 * Draw planes (flat, angled, etc) to represent where players can walk
@@ -44,9 +44,9 @@ Don McCurdy's plugin for the A-Frame Inspector allows creating of a navigation m
 3. Isolate and export only the floor model as OBJ
 4. Convert the OBJ to glTF here: [Cesium](http://52.4.31.236/convertmodel.html)
 5. Load the final navigation mesh into your scene as a normal model
-### In Blender
+## In Blender
 See Don McCurdy's post here: [https://medium.com/@donmccurdy/creating-a-nav-mesh-for-a-webvr-scene-b3fdb6bed918](https://medium.com/@donmccurdy/creating-a-nav-mesh-for-a-webvr-scene-b3fdb6bed918)
-### With A-Frame Primitives
+## With A-Frame Primitives
 You can make a navigation mesh in A-Frame out of primitives.
 ```html
 <a-scene renderer="gammaOutput: true" background="color: lightblue;">
