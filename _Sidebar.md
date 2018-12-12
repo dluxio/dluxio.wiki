@@ -6,7 +6,7 @@
   - [Inspector+Preview](https://github.com/dluxio/dluxio/wiki/Inspector-&-Preview)
   - [Publish dApp](https://github.com/dluxio/dluxio/wiki/Publish-Your-dApp)
   - [Edit Post](https://github.com/dluxio/dluxio/wiki/Edit-STEEM-Post)
-* [Assets](https://github.com/dluxio/dluxio/wiki/Assets)
+* [XR Assets](https://github.com/dluxio/dluxio/wiki/Assets)
   - [Images](https://github.com/dluxio/dluxio/wiki/Images)
   - [Videos](https://github.com/dluxio/dluxio/wiki/Videos)
   - [Audio](https://github.com/dluxio/dluxio/wiki/Audio)
