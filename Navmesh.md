@@ -122,9 +122,13 @@ Your player should be set up as a camera rig, with the head being your camera, a
    </a-entity>
 </a-entity>
 </a-scene>
+</body>
+</html>
 ```
 Finally, you need to add a bit of script for `nav-pointer`. This is already done in dlux.js, and can be added to an existing file, or inline:
 ```html
+<head>
+...
 <script>
 AFRAME.registerComponent('nav-pointer', {
   init: function () {
@@ -152,8 +156,7 @@ AFRAME.registerComponent('nav-pointer', {
   }
 });
 </script>
-</body>
-</html>
+</head>
 ```
 [Remix this example on Glitch](https://right-volcano.glitch.me)
 
