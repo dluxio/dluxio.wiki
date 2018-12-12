@@ -105,10 +105,10 @@ Define the navmesh in your scene using the asset manager, or inline:
 ```
 Your player should be set up as a camera rig, with the head being your camera, and look something like this:
 ```html
-<a-entity id="rig"
+<a-entity id="player"
      position="0 0 0"
      movement-controls="constrainToNavMesh: true">
-   <a-entity camera
+   <a-entity camera id="head"
      position="0 1.6 0"
      look-controls="pointerLockEnabled: true">
       <a-cursor nav-pointer
