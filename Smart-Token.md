@@ -5,4 +5,6 @@ This immediately allows us to start incentivizing participation in the dlux p2p 
 
 dlux smart tokens will issue new tokens from the interest pool to dlux content based on benificary rewards. must be a token holder to participate
 ## `steem-state` ([GitHub Source](https://github.com/nicholas-2/steem-state))
-dlux Smart Tokens are built on `steem-state` 
+dlux Smart Tokens are built on `steem-state`
+
+[Next: Encrypted Relay](https://github.com/dluxio/dluxio/wiki/Encrypted-Relay)
