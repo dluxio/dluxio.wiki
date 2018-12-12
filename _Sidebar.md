@@ -22,7 +22,7 @@
   - [AR Marker-Less](https://github.com/dluxio/dluxio/wiki/AR-Marker-Less)
 * [UI Overlay](https://github.com/dluxio/dluxio/wiki/UI-Overlay)
   - [XR Overlay](https://github.com/dluxio/dluxio/wiki/XR-Overlay)
-  - [2D Apps](https://github.com/dluxio/dluxio/wiki/2D-Apps)
+  - [2D dApps](https://github.com/dluxio/dluxio/wiki/2D-dApps)
 * [Blockchain Infrastructure](https://github.com/dluxio/dluxio/wiki/Blockchain-Infrastructure)
   - [Crypto Wallet](https://github.com/dluxio/dluxio/wiki/Crypto-Wallet)
   - [Smart Token](https://github.com/dluxio/dluxio/wiki/Smart-Token)
