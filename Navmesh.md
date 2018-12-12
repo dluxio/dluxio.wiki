@@ -37,17 +37,17 @@ Don McCurdy's plugin for the A-Frame Inspector allows creating of a navigation m
 4. Load the final navigation mesh into your scene as a normal model
 ## In Tinkercad
 1. Create your scene
-2. Create a _seperate_ floor model for your scene, this will be invisible later
+2. Create a **_seperate_** floor model for your scene. It will be invisible later
 * Draw planes (flat, angled, etc) to represent where players can walk
 * Leave gaps for walls and areas the player can't go
 * Then group all planes into one model
 3. Isolate and export only the floor model as OBJ
-4. Convert the OBJ to glTF here: [Cesium](http://52.4.31.236/convertmodel.html)
+4. Convert the OBJ to glTF with [Cesium](http://52.4.31.236/convertmodel.html)
 5. Load the final navigation mesh into your scene as a normal model
 ## In Blender
 See Don McCurdy's post here: [https://medium.com/@donmccurdy/creating-a-nav-mesh-for-a-webvr-scene-b3fdb6bed918](https://medium.com/@donmccurdy/creating-a-nav-mesh-for-a-webvr-scene-b3fdb6bed918)
 ## With A-Frame Primitives
-You can make a navigation mesh in A-Frame out of primitives.
+You can make a navigation mesh in A-Frame out of primitives, but only one navmesh is supported. This works fine for a big flat floor, but varied terrain will require one of the other methods to generate a glTF to use for the navmesh.
 ```html
 <a-scene renderer="gammaOutput: true" background="color: lightblue;">
 
