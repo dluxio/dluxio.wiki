@@ -3,3 +3,5 @@ The XR scene, or any other type of HTML5 `canvas` experience you build, has a la
 This overlay has all the same blockchain functionality as the XR layer, and can be treated as a menu, in game game, or any other use case you can dream up.
 
 You can even use the UI Overlay without an XR canvas.
+
+[Next: XR Overlay](https://github.com/dluxio/dluxio/wiki/XR-Overlay)
