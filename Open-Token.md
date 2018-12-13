@@ -6,7 +6,7 @@ dlux tokens allow us to reward user actions like re-steeming our ads, sharing dl
 * Distribute tokens from the reward pool to token holders, based on STEEM rewards
 * Incentives for any action a webserver can verify
 * Decentralized exchanges with asset transfer
-* Issue SMT tokens from our auction pool daily
+* Issue tokens from our auction pool daily
 
 > **New tokens added to the reward pool can be earned by token holders for dlux content based on beneficiary rewards.**
 
