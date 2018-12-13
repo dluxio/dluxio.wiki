@@ -11,7 +11,7 @@ They allow us to reward user actions such as re-steeming our ads, sharing dlux o
 > **New tokens added to the reward pool can be earned by token holders for dlux content based on beneficiary rewards.**
 
 ## dlux Open Token ([GitHub Source](https://github.com/dluxio/dlux_open_token))
-dlux maintains a `steem-state` node to generate the reward pool.
+The initial dlux token is built using `steem-state`, and dlux maintains a node to generate the reward pool.
 
 At 5% APY inflation, every 100 STEEM blocks produce 47.5 dlux, which is added to the reward pool.
 
