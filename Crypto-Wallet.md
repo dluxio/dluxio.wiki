@@ -23,4 +23,4 @@ code here
 ```javascript
 code here
 ```
-[Next: Smart Token](https://github.com/dluxio/dluxio/wiki/Smart-Token)
+[Next: Encrypted Relay](https://github.com/dluxio/dluxio/wiki/Encrypted-Relay)
