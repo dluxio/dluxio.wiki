@@ -27,7 +27,7 @@
   - [Crypto Wallet](https://github.com/dluxio/dluxio/wiki/Crypto-Wallet)
     - [Open Token](https://github.com/dluxio/dluxio/wiki/Open-Token)
     - [Open Markets](https://github.com/dluxio/dluxio/wiki/Open-Markets)
-    - [DEX](https://github.com/dluxio/dluxio/wiki/Open-Token)
+    - [DEX](https://github.com/dluxio/dluxio/wiki/Decentralized-Exchange)
   - [Encrypted Relay](https://github.com/dluxio/dluxio/wiki/Encrypted-Relay)
     - [Chat Service](https://github.com/dluxio/dluxio/wiki/Encrypted-Relay)
   - [IPFS Gateway](https://github.com/dluxio/dluxio/wiki/IPFS-Gateway)
