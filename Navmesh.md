@@ -55,7 +55,7 @@ Don McCurdy's plugin for the A-Frame Inspector allows creating of a navigation m
 ## In Blender
 See Don McCurdy's post here: [https://medium.com/@donmccurdy/creating-a-nav-mesh-for-a-webvr-scene-b3fdb6bed918](https://medium.com/@donmccurdy/creating-a-nav-mesh-for-a-webvr-scene-b3fdb6bed918)
 ## Using A-Frame Primitives
-You can make a navigation mesh in A-Frame out of primitives, but only one navmesh is supported. This works fine for a big flat floor, but varied terrain will require one of the other methods to generate a glTF to use for the navmesh.
+You can make a navigation mesh in A-Frame using a primitive, but only one navmesh is supported in a scene. This works fine for a big flat floor, but being limited to one primitive doesn't work for building varied terrain, which instead requires one of the other methods of generating a glTF to use for the navmesh.
 ```html
 <a-scene renderer="gammaOutput: true" background="color: lightblue;">
 
@@ -105,7 +105,7 @@ We will be using:
 
 </head>
 ```
-Define the navmesh in your scene using the asset manager, or inline:
+Define the navmesh in your scene
 ```html
 <body>
   <a-scene>
