@@ -2,7 +2,7 @@ Click on your app (right window) to select it.
 
 You can crack it open and look under the hood anytime by pressing:
 
- `Ctl` + `Alt` + `I`
+**Ctl-Alt-I**
 
 This is called the Inspector, and it is an extremely powerful tool for looking at your scene in 3D.
 
@@ -12,7 +12,7 @@ You can use it edit your scene, place objects, rotate them, etc.
 
 Changes made on the left side will not appear in the right side until you click `Update App`. This reloads the app with any fresh changes from the code panel, and destroys any changes you've made via the Inspector, so only do this after transposing all information you want to keep.
 
-1. Click in the VR app and press `Ctl` + `Alt` + `I` to open the inspector.
+1. Click in the VR app and press **Ctl-Alt-I** to open the inspector.
 
 2. Use the movement arrows and controls to place your item.
 
@@ -32,9 +32,9 @@ Once you're happy with how your app is working, you need to generate the preview
 
 For the blog, you need a traditional preview image, and for the portal inside dlux that goes to your experience, you need a 360 preview image.
 
-1. Take a 16x9 traditional photo for the Steem blog entry by pressing `Ctl` + `Alt` + `S`
+1. Take a 16x9 traditional photo for the Steem blog entry by pressing **Ctl-Alt-S**
 
-2. Take a 360 photo for the portal preview by pressing `Ctl` + `Alt` + `Shift` + `S`
+2. Take a 360 photo for the portal preview by pressing **Ctl-Alt-Shift-S**
 
 3. Upload both photos to [IPFS](https://github.com/dluxio/dluxio/wiki/IPFS-Storage)
 
