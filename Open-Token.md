@@ -14,7 +14,7 @@ The reward pool will incentivize people to run `steem-state` nodes to verify int
 
 Others are encouraged to provide services and bid the cost down, just like on AWS (Amazon Web Services).
 
-For instance, here is a data structure for our IPFS pinning service:
+Here is a data structure for our IPFS pinning service:
 ```javascript
 stats: {
     hashLastIBlock: '',
@@ -63,11 +63,9 @@ stats: {
   }
 }
 ```
-All participating witness nodes bid, and the lowest 20 bids are averaged to determine the price. Reward tokens are paid out equally.
-
-The program verifies your service is online, and tokens are distributed from the rewards pool per kb stored.
-
 ### How it works
+All participating witness nodes bid, and the lowest 20 bids are averaged to determine the price. Reward tokens are paid out equally. The program verifies your service is online, and tokens are distributed from the rewards pool per kb stored.
+
 1. Call `dlux-token` for stats
 2. `dlux-token` returns the preferred IPFS nodes you can upload to
 3. Upload event happens, program records kbs data transfer
