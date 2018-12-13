@@ -81,6 +81,4 @@ dlux Smart Tokens are built with `steem-state`
 
 Our `steem-state` node currently runs on a free Heroku dyno, and anyone else is welcome to as well!
 
- 
-
-[Next: Encrypted Relay](https://github.com/dluxio/dluxio/wiki/Encrypted-Relay)
+[Next: Crypto Wallet](https://github.com/dluxio/dluxio/wiki/Crypto-Wallet)
