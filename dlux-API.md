@@ -1,5 +1,10 @@
 dlux is the ultimate STEEM blockchain infrastructure. Not only does it publish any type of dApp you can imagine to the chain, it allows those posts to make posts!
 
+## Token API
+Read-only, allows you to see token stats
+
+
+## Post API
 The following API allows users of your dApp to request to post new content to dlux: 
 * Triggering the following code from the XR container will prompt the dApp user to make a STEEM post
 ```javascript
