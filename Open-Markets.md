@@ -58,3 +58,5 @@ All participating witness nodes bid, and the lowest 20 bids are averaged to dete
 2. `dlux-token` returns the preferred IPFS nodes you can upload to
 3. Upload event happens, program records kbs data transfer
 4. kb/reward amount paid out from rewards pool
+
+[Next: Decentralized Exchange](https://github.com/dluxio/dluxio/wiki/Decentralized-Exchange)
