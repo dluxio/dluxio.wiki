@@ -25,7 +25,6 @@
 * [Web2D](https://github.com/dluxio/dluxio/wiki/2D-dApps)
 * [Blockchain Infrastructure](https://github.com/dluxio/dluxio/wiki/Blockchain-Infrastructure)
   - [Open Token](https://github.com/dluxio/dluxio/wiki/Open-Token)
-  - [Crypto Wallet](https://github.com/dluxio/dluxio/wiki/Crypto-Wallet)
   - [Encrypted Relay](https://github.com/dluxio/dluxio/wiki/Encrypted-Relay)
   - [IPFS Gateway](https://github.com/dluxio/dluxio/wiki/IPFS-Gateway)
   - [Witness Node](https://github.com/dluxio/dluxio/wiki/Witness-Node)
