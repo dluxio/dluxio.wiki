@@ -1,4 +1,4 @@
-## The first dlux tokens are being sold at auction in VR right now [dlux.io/ico](https://dlux.io/ico)
+# The first dlux tokens are being sold at auction in VR right now [dlux.io/ico](https://dlux.io/ico)
 
 dlux tokens allow us to reward user actions like re-steeming our ads, sharing dlux on other social platforms, and other types of engagement. 
 
