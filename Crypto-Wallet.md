@@ -1,10 +1,26 @@
-dlux dApps include STEEM wallet functionality.
+dlux dApps include a sophisticated cryptographic wallet packing serious functionality.
 
-Authenticated users can use the wallet to sign transactions, including custom JSON smart contracts, transferring crypto, voting, delegating vote power, etc.
+# Integrated
+Our wallet handles STEEM assets, as well as `steem-state` assets like `dlux Open Token` and `Steem Monsters`
 
-Send
+## Unified Asset View
+See all your assets in one place:
+* Crypto Assets
+* Non Fungible Tokens
+* Smart Contracts
 
-Balance Inquiry API
+Authenticated users can perform:
+* Asset Transfers
+* Escrow Transactions
+* Voting
+* Delegation
 
-
+### Send API
+```javascript
+code here
+```
+### Balance Inquiry API
+```javascript
+code here
+```
 [Next: Smart Token](https://github.com/dluxio/dluxio/wiki/Smart-Token)
