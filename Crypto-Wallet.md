@@ -1,9 +1,9 @@
 dlux dApps include a sophisticated cryptographic wallet packing serious functionality.
 
 # Integrated
-Our wallet handles STEEM assets, as well as `steem-state` assets like `dlux Open Token` and `Steem Monsters`
+Our wallet handles `STEEM` assets, as well as `steem-state` assets like `dlux Open Token` and `Steem Monsters`
 
-## Unified Asset View
+### Unified Asset View
 See all your assets in one place:
 * Crypto Assets
 * Non Fungible Tokens
