@@ -4,6 +4,31 @@ This immediately allows us to start incentivizing participation in the dlux p2p 
 
 dlux smart tokens will issue new tokens from the interest pool to dlux content based on benificary rewards. must be a token holder to participate
 
+dlux dApps include a sophisticated cryptographic wallet packing serious functionality.
+
+## Integrated Wallet
+Our wallet handles `STEEM` assets, as well as `steem-state` assets like `dlux Open Token` and `Steem Monsters`
+
+### Unified Asset View
+See all your assets in one place:
+* Crypto Assets
+* Non Fungible Tokens
+* Smart Contracts
+
+Authenticated users can perform:
+* Asset Transfers
+* Escrow Transactions
+* Voting
+* Delegation
+
+### Send API
+```javascript
+code here
+```
+### Balance Inquiry API
+```javascript
+code here
+```
 ## dlux Open Token ([GitHub Source](https://github.com/dluxio/dlux_open_token))
 
 Each 100 STEEM blocks get saved to local storage then posts a state file to IPFS which generates a hash for an announcement transaction linking to the latest `steem-state`, blocks produce 47.5 dlux through inflation that go into the reward pool. Inflates at 5% APY
