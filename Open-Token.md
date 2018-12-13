@@ -10,7 +10,7 @@ Each 100 STEEM blocks get saved to local storage then posts a state file to IPFS
 
 The reward pool will incentivize people to run `steem-state` nodes to verify integrity and that we're running our code correctly and fairly provable through the hash. The 20 fastest verification responses earn rewards.
 
-## dlux Open Market
+## dlux Open Markets
 
 Others are encouraged to provide services and bid the cost down, just like on AWS (Amazon Web Services).
 
