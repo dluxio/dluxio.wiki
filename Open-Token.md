@@ -1,6 +1,8 @@
 ## The first dlux tokens are being sold at auction in VR right now [dlux.io/ico](https://dlux.io/ico)
 
-They allow us to reward user actions such as re-steeming our ads, sharing dlux on other social platforms, and other types of engagement. 
+Or simply send STEEM to @robotolux to earn dlux Open Token
+
+dOT allows us to reward user actions such as re-steeming our ads, sharing dlux on other social platforms, and other types of engagement. 
 
 * Immediately incentivize participation in the dlux p2p economy
 * Distribute tokens from the reward pool to token holders, based on STEEM rewards
