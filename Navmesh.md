@@ -12,6 +12,8 @@ Navmesh comes built into dlux boilerplates, and should be updated as the scene c
 ```
 
 # How to Create a Navmesh
+> In the easiest case, a nav mesh can just be a simple mesh covering parts of the scene where characters are allowed to travel. Stairs become ramps, and obstacles are holes in the mesh. [_Don McCurdy_](https://medium.com/@donmccurdy/creating-a-nav-mesh-for-a-webvr-scene-b3fdb6bed918)
+
 There are many different ways to create the glTF for your navmesh. Here are some of the workflows we have had success with.
 ## Navigation Mesh A-Frame Inspector Plugin ([GitHub Source](https://github.com/donmccurdy/aframe-inspector-plugin-recast))
 Don McCurdy's plugin for the A-Frame Inspector allows creating of a navigation mesh from an existing A-Frame scene 
