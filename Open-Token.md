@@ -67,7 +67,7 @@ All participating witness nodes bid, and the lowest 20 bids are averaged to dete
 
 The program verifies your service is online, and tokens are distributed from the rewards pool per kb stored.
 
-### How this works
+### How it works
 1. Call `dlux-token` for stats
 2. `dlux-token` returns the preferred IPFS nodes you can upload to
 3. Upload event happens, program records kbs data transfer
