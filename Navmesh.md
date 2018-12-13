@@ -13,12 +13,11 @@ Navmesh comes built into dlux boilerplates, and should be updated as the scene c
 
 # How to Create a Navmesh
 There are many different ways to create the glTF for your navmesh. Here are some of the workflows we have had success with.
-## Navigation Mesh A-Frame Inspector Plugin
+## Navigation Mesh A-Frame Inspector Plugin [GitHub Source](https://github.com/donmccurdy/aframe-inspector-plugin-recast)
 Don McCurdy's plugin for the A-Frame Inspector allows creating of a navigation mesh from an existing A-Frame scene 
 
 ![A-Frame Inspector Plugin Recast](https://user-images.githubusercontent.com/1848368/40598442-a2d92fac-61fc-11e8-9dfe-4de1c56ee6e6.gif)
-
-[GitHub Source](https://github.com/donmccurdy/aframe-inspector-plugin-recast)
+``Kitchen v2 by Jerad Bitner, on Google Poly.
 
 1. Create your scene
 2. Use this plugin to create and test a navigation mesh
