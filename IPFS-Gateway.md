@@ -4,7 +4,7 @@ Upload assets to IPFS from dlux.
 ## IPFS Pinning
 dlux pins content that is uploaded to IPFS.
 
-Others are encouraged to build competing pinning services and bid in a free market.
+Others are encouraged to build competing pinning services and bid in [Open Markets](https://github.com/dluxio/dluxio/wiki/Open-Markets).
 
 ## IPFS API
 ### `js-ipfs-api` ([GitHub Source](https://github.com/ipfs/js-ipfs-http-client))
