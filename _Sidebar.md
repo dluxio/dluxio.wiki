@@ -26,7 +26,7 @@
 * [Blockchain Infrastructure](https://github.com/dluxio/dluxio/wiki/Blockchain-Infrastructure)
   - [Crypto Wallet](https://github.com/dluxio/dluxio/wiki/Crypto-Wallet)
     - [Open Token](https://github.com/dluxio/dluxio/wiki/Open-Token)
-    - [Open Markets](https://github.com/dluxio/dluxio/wiki/Open-Token)
+    - [Open Markets](https://github.com/dluxio/dluxio/wiki/Open-Markets)
     - [DEX](https://github.com/dluxio/dluxio/wiki/Open-Token)
   - [Encrypted Relay](https://github.com/dluxio/dluxio/wiki/Encrypted-Relay)
     - [Chat Service](https://github.com/dluxio/dluxio/wiki/Encrypted-Relay)
