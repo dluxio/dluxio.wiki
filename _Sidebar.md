@@ -30,5 +30,5 @@
   - [IPFS Gateway](https://github.com/dluxio/dluxio/wiki/IPFS-Gateway)
   - [Witness Node](https://github.com/dluxio/dluxio/wiki/Witness-Node)
   - [dlux API](https://github.com/dluxio/dluxio/wiki/dlux-API)
-    - [Token API](https://github.com/dluxio/dluxio/wiki/Token-API)
-    - [Post API](https://github.com/dluxio/dluxio/wiki/Post-API)
+    - [Token](https://github.com/dluxio/dluxio/wiki/Token)
+    - [Post](https://github.com/dluxio/dluxio/wiki/Post)
