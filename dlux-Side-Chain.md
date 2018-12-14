@@ -1,11 +1,18 @@
 The dlux side chain is comprised of State, Relay, and IPFS nodes. Together, the nodes are able to verify things off chain to reach deterministic soft consensus on state.
 
+**State Nodes:** Record state of IPFS, Relay, and State nodes every 100 blocks to generate reward pool and reach consensus about the state of dlux token
+
+**Relay Nodes:** Turn servers offering real-time authentication for live-streaming, gaming, chatrooms, and avatars
+
+**IPFS Nodes:** File hosting services that pin IPFS assets to storage
+
 ### Oracle Node Framework
 1. State Nodes keep the most recent 100 STEEM blocks in local storage
 2. Every 100 blocks, a state file is posted to IPFS
 3. An announcement transaction broadcasts the IPFS hash, linking to the state file
 4. 5 blocks later, the state file is compared along with node performance
 
+### Decentralized Mesh Network
 Each node queries every other node to make sure there is consensus to verify the non-reversible block every 100 blocks that issues block rewards, which are determined by the bid rate (cost of running a node) determined by the users running nodes, and the users querying 
 
 All nodes are ranked on their performance: including latency, demand, accuracy, uptime, and usage.
