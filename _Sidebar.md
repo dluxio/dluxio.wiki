@@ -27,7 +27,7 @@
   - [Crypto Wallet](https://github.com/dluxio/dluxio/wiki/Crypto-Wallet)
     - [dlux Token](https://github.com/dluxio/dluxio/wiki/dlux-Token)
     - [STEEM](https://github.com/dluxio/dluxio/wiki/STEEM)
-  - [Side Chain](https://github.com/dluxio/dluxio/wiki/Side-Chain)
+  - [dlux Side Chain](https://github.com/dluxio/dluxio/wiki/Side-Chain)
     - [Encrypted Relay](https://github.com/dluxio/dluxio/wiki/Encrypted-Relay)
     - [IPFS Gateway](https://github.com/dluxio/dluxio/wiki/IPFS-Gateway)
     - [Open Markets](https://github.com/dluxio/dluxio/wiki/Open-Markets)
