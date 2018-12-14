@@ -36,4 +36,4 @@
     - [State Oracle](https://github.com/dluxio/dluxio/wiki/State-Oracle)
     - [Relay Oracle](https://github.com/dluxio/dluxio/wiki/Relay-Oracle)
     - [IPFS Oracle](https://github.com/dluxio/dluxio/wiki/IPFS-Oracle)
- * [API](https://github.com/dluxio/dluxio/wiki/dlux-API)
+    - [API](https://github.com/dluxio/dluxio/wiki/dlux-API)
