@@ -35,5 +35,5 @@
     - [Relay Oracle](https://github.com/dluxio/dluxio/wiki/Relay-Oracle)
     - [IPFS Oracle](https://github.com/dluxio/dluxio/wiki/IPFS-Oracle)
   - [Decentralized Exchange](https://github.com/dluxio/dluxio/wiki/Decentralized-Exchange)
-  - [API](https://github.com/dluxio/dluxio/wiki/dlux-API)
+  - [dlux API](https://github.com/dluxio/dluxio/wiki/dlux-API)
   - [Witness Node](https://github.com/dluxio/dluxio/wiki/Witness-Node)
