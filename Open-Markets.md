@@ -1,4 +1,4 @@
-# Oracle Framework for Nodes
+# Oracle Node Framework
 Finally we have a way to verify something is done off chain. This means we can incentivize people to build decentralized infrastructure.
 
 Arrive at a consensus of real world things in a deterministic way on blockchain.
