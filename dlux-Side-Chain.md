@@ -12,6 +12,19 @@ The dlux side chain is comprised of State, Relay, and IPFS nodes. Together, the 
 3. An announcement transaction broadcasts the IPFS hash, linking to the state file
 4. 5 blocks later, the state file is compared along with node performance
 
+Finally we have a way to verify something is done off chain. This means we can incentivize people to build decentralized infrastructure.
+
+Arrive at a consensus of real world things in a deterministic way on blockchain.
+
+Each STEEM account can run one IPFS Node, one State Node, and one Relay Node.
+
+Put up relay with domain name and bidrate
+```javascript
+dlux_token_relay_add {
+domain=chat.dlux.io
+bidrate=10000
+}
+```
 ### Decentralized Mesh Network
 Each node queries every other node to make sure there is consensus to verify the non-reversible block every 100 blocks that issues block rewards, which are determined by the bid rate (cost of running a node) determined by the users running nodes, and the users querying 
 
