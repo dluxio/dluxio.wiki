@@ -57,4 +57,4 @@ All participating witness nodes bid, and the lowest 20 bids are averaged to dete
 3. Upload event happens, program records kbs data transfer
 4. kb/reward amount paid out from rewards pool
 
-[Next: Decentralized Exchange](https://github.com/dluxio/dluxio/wiki/Decentralized-Exchange)
+[Next: dlux API](https://github.com/dluxio/dluxio/wiki/dlux-API)
