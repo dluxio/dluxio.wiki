@@ -10,18 +10,7 @@ Our `steem-state` node currently runs on a free Heroku dyno, and anyone else is 
 ```javascript
 code goes here
 ```
-### Oracle Framework for Nodes
-Finally we have a way to verify something is done off chain. This means we can incentivize people to build decentralized infrastructure.
 
-Arrive at a consensus of real world things in a deterministic way on blockchain.
-Account can run IPFS Node, Steem-State node, and relay node
-Put up relay with domain name and bidrate
-```javascript
-dlux_token_relay_add {
-domain=chat.dlux.io
-bidrate=10000
-}
-```
 Steem state is storing the state of all 
 
 relay nodes are turn servers that can handle real time traffic authentication, like twitch, and video games
