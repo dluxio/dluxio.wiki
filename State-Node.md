@@ -1,6 +1,6 @@
 State Nodes are `steem-state` nodes collectively determining the state of dlux token.
 
-Our `steem-state` node currently runs on a free Heroku dyne.
+Our `steem-state` node currently runs on a free Heroku dyno:
 ```javascript
 code goes here
 ```
