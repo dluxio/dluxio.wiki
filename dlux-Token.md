@@ -22,4 +22,4 @@ Want dlux tokens? send STEEM to @robotolux
 
 The reward pool is used to incentivize others to run `steem-state` nodes to verify integrity and that we're running our code fairly and correctly, provable through the hash. The 20 fastest verification responses earn rewards.
 
-[Next: STEEM Token](https://github.com/dluxio/dluxio/wiki/STEEM-Token)
+[Next: STEEM](https://github.com/dluxio/dluxio/wiki/STEEM)
