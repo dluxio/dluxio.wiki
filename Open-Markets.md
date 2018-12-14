@@ -12,4 +12,4 @@ bidrate=10000
 ```
 
 
-[Next: State Node](https://github.com/dluxio/dluxio/wiki/State-Node)
+[Next: State Oracle](https://github.com/dluxio/dluxio/wiki/State-Oracle)
