@@ -16,6 +16,8 @@
     - [Models+Textures](https://github.com/dluxio/dluxio/wiki/Models+Textures)
   - [Components](https://github.com/dluxio/dluxio/wiki/XR-Components)
     - [Environment](https://github.com/dluxio/dluxio/wiki/Environment)
+    - [Collisions](https://github.com/dluxio/dluxio/wiki/Collisions)
+    - [Physics](https://github.com/dluxio/dluxio/wiki/Physics)
     - [Navmesh](https://github.com/dluxio/dluxio/wiki/Navmesh)
     - [Player Rig](https://github.com/dluxio/dluxio/wiki/Player-Rig)
     - [Controls](https://github.com/dluxio/dluxio/wiki/Controls)
