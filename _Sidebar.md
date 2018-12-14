@@ -25,7 +25,7 @@
 * [Web2D](https://github.com/dluxio/dluxio/wiki/2D-dApps)
 * [Blockchain Infrastructure](https://github.com/dluxio/dluxio/wiki/Blockchain-Infrastructure)
   - [Crypto Wallet](https://github.com/dluxio/dluxio/wiki/Crypto-Wallet)
-    - [dlux Token](https://github.com/dluxio/dluxio/wiki/Open-Token)
+    - [dlux Token](https://github.com/dluxio/dluxio/wiki/dlux-Token)
     - [STEEM](https://github.com/dluxio/dluxio/wiki/STEEM)
   - [Open Markets](https://github.com/dluxio/dluxio/wiki/Open-Markets)
     - [State Oracle](https://github.com/dluxio/dluxio/wiki/State-Oracle)
