@@ -32,7 +32,7 @@
   - [Decentralized Exchange](https://github.com/dluxio/dluxio/wiki/Decentralized-Exchange)
   - [Encrypted Relay](https://github.com/dluxio/dluxio/wiki/Encrypted-Relay)
   - [IPFS Gateway](https://github.com/dluxio/dluxio/wiki/IPFS-Gateway)
-  - [Open Markets](https://github.com/dluxio/dluxio/wiki/Open-Markets)
+  - [Open Markets](https://github.com/dluxio/dluxio/wiki/Open-Market)
     - [State Oracle](https://github.com/dluxio/dluxio/wiki/State-Oracle)
     - [Relay Oracle](https://github.com/dluxio/dluxio/wiki/Relay-Oracle)
     - [IPFS Oracle](https://github.com/dluxio/dluxio/wiki/IPFS-Oracle)
