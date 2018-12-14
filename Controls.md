@@ -12,6 +12,21 @@ AFRAME.registerComponent('custom-controls', {
 });
 </script>
 ```
+Listen for the Oculus Touch X button
+```javascript
+AFRAME.registerComponent('x-button-listener', {
+  init: function () {
+    var el = this.el;
+    el.addEventListener('xbuttondown', function (evt) {
+      el.setAttribute('visible', !el.getAttribute('visible'));
+    });
+  }
+});
+```
+Then attach the component to the entity
+```html
+<a-entity oculus-touch-controls x-button-listener></a-entity>
+```
 #### `gamepad-controls` ([GitHub Source](https://github.com/donmccurdy/aframe-extras/blob/master/src/controls/gamepad-controls.js))
 Includes a rotate function
 ```javascript
