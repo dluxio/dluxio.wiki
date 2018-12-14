@@ -20,4 +20,4 @@ const ipfs = window.IpfsApi({ host: 'ipfs.dlux.io', port: '4002', protocol: 'htt
           let url = `https://ipfs.io/ipfs/${result[0].hash}`
           console.log(`Url --> ${url}`)
 ```
-[Next: IPFS Oracle](https://github.com/dluxio/dluxio/wiki/IPFS-Oracle)
+[Next: Open Markets](https://github.com/dluxio/dluxio/wiki/Open-Markets)
