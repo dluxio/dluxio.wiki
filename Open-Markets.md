@@ -12,4 +12,4 @@ bidrate=10000
 ```
 
 
-[Next: Decentralized Exchange](https://github.com/dluxio/dluxio/wiki/Decentralized-Exchange)
+[Next: State Node](https://github.com/dluxio/dluxio/wiki/State-Node)
