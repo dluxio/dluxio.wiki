@@ -2,7 +2,7 @@ The dlux side chain is comprised of State, Relay, and IPFS nodes. Together, the 
 
 **State Nodes:** Record state of IPFS, Relay, and State nodes every 100 blocks to generate reward pool and reach consensus about the state of dlux token using `steem-state` ([GitHub Source](https://github.com/nicholas-2/steem-state))
 
-**Relay Nodes:** Turn servers offering real-time authentication for live-streaming, gaming, chatrooms, and avatars
+**Relay Nodes:** Turn servers offering real-time authentication for live-streaming, gaming, chatrooms, and avatars using `d-connect` ([Glitch Source](https://glitch.com/edit/#!/dconnect))
 
 **IPFS Nodes:** File hosting services that pin IPFS assets to storage
 
