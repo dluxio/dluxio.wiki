@@ -1,1 +1,2 @@
-[Next: IPFS Oracle](https://github.com/dluxio/dluxio/wiki/IPFS-Oracle)
+
+[Next: IPFS Gateway](https://github.com/dluxio/dluxio/wiki/IPFS-Gateway)
