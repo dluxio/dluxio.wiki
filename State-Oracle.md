@@ -2,9 +2,6 @@ By running a State Oracle, you join a mesh network of nodes forming a side-chain
 
 State Oracles are nodes running `steem-state` to collectively determine the state of dlux token.
 
-### `steem-state` ([GitHub Source](https://github.com/nicholas-2/steem-state))
-All witness `steem-state` nodes save the most current 100 STEEM blocks to local storage. Every 100 blocks, a state file is posted to IPFS. The hash generated is broadcast in an announcement transaction, linking to the state file. Any witness can validate the dlux node and audit the state.
-
 Our `steem-state` node currently runs on a free Heroku dyno, and anyone else is welcome to build one as well!
 
 ```javascript
