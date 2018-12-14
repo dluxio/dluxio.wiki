@@ -5,4 +5,4 @@ Our `steem-state` node currently runs on a free Heroku dyne.
 code goes here
 ```
 
-[Next: Relay Oracle](https://github.com/dluxio/dluxio/wiki/Relay-Oracle)
+[Next: Relay Node](https://github.com/dluxio/dluxio/wiki/Relay-Node)
