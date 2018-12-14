@@ -27,7 +27,7 @@
   - [Crypto Wallet](https://github.com/dluxio/dluxio/wiki/Crypto-Wallet)
     - [dlux Token](https://github.com/dluxio/dluxio/wiki/dlux-Token)
     - [STEEM](https://github.com/dluxio/dluxio/wiki/STEEM)
-  - [Open Markets](https://github.com/dluxio/dluxio/wiki/Open-Markets)
+  - [Service Market](https://github.com/dluxio/dluxio/wiki/Open-Markets)
     - [State Oracle](https://github.com/dluxio/dluxio/wiki/State-Oracle)
     - [Relay Oracle](https://github.com/dluxio/dluxio/wiki/Relay-Oracle)
     - [IPFS Oracle](https://github.com/dluxio/dluxio/wiki/IPFS-Oracle)
