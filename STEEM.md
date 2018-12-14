@@ -1,1 +1,1 @@
-[Next: Open Markets](https://github.com/dluxio/dluxio/wiki/Open-Markets)
+[Next: Witness Node](https://github.com/dluxio/dluxio/wiki/Witness-Node)
