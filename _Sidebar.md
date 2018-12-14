@@ -29,7 +29,6 @@
     - [STEEM](https://github.com/dluxio/dluxio/wiki/STEEM)
   - [Side Chain](https://github.com/dluxio/dluxio/wiki/Side-Chain)
     - [Open Markets](https://github.com/dluxio/dluxio/wiki/Open-Markets)
-    - [Oracles](https://github.com/dluxio/dluxio/wiki/Oracles)
       - [State Oracle](https://github.com/dluxio/dluxio/wiki/State-Oracle)
       - [Relay Oracle](https://github.com/dluxio/dluxio/wiki/Relay-Oracle)
       - [IPFS Oracle](https://github.com/dluxio/dluxio/wiki/IPFS-Oracle)
