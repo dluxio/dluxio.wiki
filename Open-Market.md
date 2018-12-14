@@ -1,4 +1,6 @@
-# Oracle Node Framework
+Open markets allow free market activity. We have created an open market and made our infrastructure services available to anyone who wants to participate. This self-incentivizes infrastructure growth.
+
+## Oracle Node Framework
 Finally we have a way to verify something is done off chain. This means we can incentivize people to build decentralized infrastructure.
 
 Arrive at a consensus of real world things in a deterministic way on blockchain.
