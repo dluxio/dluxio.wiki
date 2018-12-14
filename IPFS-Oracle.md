@@ -1,3 +1,5 @@
+IPFS Oracles are hosting nodes that pin assets to storage.
+
 Others are encouraged to provide services and bid the cost down, just like on AWS (Amazon Web Services).
 
 Here is a data structure for our IPFS pinning service:
