@@ -21,8 +21,8 @@ Each STEEM account can run one IPFS Node, one State Node, and one Relay Node.
 Put up relay with domain name and bidrate
 ```json
 dlux_token_relay_add {
-domain=chat.dlux.io
-bidrate=10000
+domain: 'https://token.dlux.io',
+bidRate: 10000
 }
 ```
 ### Decentralized Mesh Network
