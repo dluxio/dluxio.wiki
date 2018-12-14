@@ -28,4 +28,4 @@ The hash is deterministic and already agreed on, the outcome is easy to know, be
 
 Each node queries every other node to make sure there is consensus to verify the non-reversible block every 100 blocks that issues block rewards, which are determined by the bid rate (cost of running a node) determined by the users running nodes, and the users querying 
 
-[Next: Encrypted Relay](https://github.com/dluxio/dluxio/wiki/Encrypted-Relay)
+[Next: Relay Oracle](https://github.com/dluxio/dluxio/wiki/Relay-Oracle)
