@@ -4,4 +4,4 @@ Running a witness node would allow dlux to run plugins that monitor STEEM data, 
 
 Currently this is part of our roadmap.
 
-[Next: dlux API](https://github.com/dluxio/dluxio/wiki/dlux-API)
+[Next: dlux Side Chain](https://github.com/dluxio/dluxio/wiki/dlux-Side-Chain)
