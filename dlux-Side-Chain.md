@@ -1,6 +1,6 @@
 The dlux side chain is comprised of State, Relay, and IPFS nodes. Together, the nodes are able to verify things off chain to reach deterministic soft consensus on state.
 
-**State Nodes:** Record state of IPFS, Relay, and State nodes every 100 blocks to generate reward pool and reach consensus about the state of dlux token
+**State Nodes:** Record state of IPFS, Relay, and State nodes every 100 blocks to generate reward pool and reach consensus about the state of dlux token using `steem-state` ([GitHub Source](https://github.com/nicholas-2/steem-state))
 
 **Relay Nodes:** Turn servers offering real-time authentication for live-streaming, gaming, chatrooms, and avatars
 
@@ -20,7 +20,5 @@ All nodes are ranked on their performance: including latency, demand, accuracy, 
 An average of the top 20 nodes in each category sets the bid rate (price per unity). 
 
 The hash is deterministic and already agreed on, the outcome is easy to know, because the if statement is known.
-
-### `steem-state` ([GitHub Source](https://github.com/nicholas-2/steem-state))
 
 [Next: Decentralized Exchange](https://github.com/dluxio/dluxio/wiki/Decentralized-Exchange) 
