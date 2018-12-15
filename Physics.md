@@ -5,8 +5,8 @@ We recommend a nav mesh to restrict player movement because it allows use of glT
 
 To use the physics system, you myst define body types and shapes:
 * `static-body` for the floor and walls
-* `kinematic-body` for the camera rig (not required)
 * `dynamic-body` for anything else that's moveable
+* `kinematic-body` for the camera rig (not required)
 
 Ideally, we would use a model for our world, which would have varied terrain in a glTF format as we do with `nav-mesh`. Set its body type to static and its shape to mesh. 
 ```html
