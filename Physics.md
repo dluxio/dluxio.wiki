@@ -1,11 +1,11 @@
 ### Use
 `aframe-physics-system` by Don McCurdy ([GitHub Source](https://github.com/donmccurdy/aframe-physics-system)) is not used by default.
 
-We recommend a navmesh to restrict player movement because it allows use of glTF files with shapes more complex than primitive geometries.
+We recommend a nav mesh to restrict player movement because it allows use of glTF files with shapes more complex than primitive geometries, meaning your ground can be varied terrain, not just flat. Interaction with static and dynamic objects can be achieved with AABB Collider and SuperHands. If you need physics, keep reading.
 
 To use the physics system, you myst define body types and shapes:
 * `static-body` for the floor and walls
-* `kinematic-body` for the camera rig
+* `kinematic-body` for the camera rig (not required)
 * `dynamic-body` for anything else that's moveable
 
 Ideally, we would use a model for our world, which would have varied terrain in a glTF format as we do with `nav-mesh`. Set its body type to static and its shape to mesh. 
