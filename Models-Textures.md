@@ -8,4 +8,6 @@ To upload a model, change the extension to .txt and upload it to globalupload.io
 
 Add the hash to the asset manager.
 
+[glTF loader example](https://threejs.org/examples/webgl_loader_gltf.html)
+
 [Next: Audio](https://github.com/dluxio/dluxio/wiki/Audio)
