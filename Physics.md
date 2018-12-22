@@ -3,7 +3,7 @@ At this time, dlux does not use `aframe-physics-system` by Don McCurdy ([GitHub 
 
 To create collisions with the ground, floor, and walls, we recommend a nav mesh to restrict player movement.
 
-A nav mesh, quite simply, is a false invisible floor that the player is allowed to move on. For example, if you do not want a player to walk through a wall, there should be a gap in the nav mesh so they are not permitted to move there.
+A nav mesh is an invisible floor that the player is allowed to move on. For example, if you do not want a player to walk through a wall, there should be a gap in the nav mesh so they are not permitted to move there.
 
 This approach has better performance, and allows the use of glTF files with shapes more complex than primitive geometries, meaning your ground can be varied terrain, not just flat. Interaction with static and dynamic objects can be achieved with AABB Collider and SuperHands.
 
@@ -22,7 +22,7 @@ Ideally, we would use a model for our world, which would have varied terrain in 
           static-body="shape: mesh"
           nav-mesh></a-entity
 ```
- Unfortunately, "shape: mesh" is depreciated, and does not work with the `kinematic-body`. Therefore, complex shapes are not supported, only simple geometries, like ramps, boxes, and spheres, where shape typically doesn't need to be defined, and the default is auto.
+Unfortunately, "shape: mesh" is depreciated, and does not work with the `kinematic-body`. Therefore, complex shapes are not supported, only simple geometries, like ramps, boxes, and spheres, where shape typically doesn't need to be defined, and the default is auto.
 
 The big drawback to using the physics system is you can't have varied terrain for the floor because shape: mesh is depreciated. If your scene has a flat floor and you want to use physics, here's how:
 
@@ -40,3 +40,8 @@ You will need:
 <script src="https://rawgit.com/fernandojsg/aframe-teleport-controls/master/dist/aframe-teleport-controls.min.js"></script>
 </head>
 ```
+Add a `static-body` floor (primitives only)
+```html
+<a plane id="floor" static-body height="20" width="20"></plane>
+```
+Add a `kinematic-body` camera rig
