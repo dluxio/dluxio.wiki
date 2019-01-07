@@ -1,5 +1,5 @@
 ## Integrated Wallet
-Our wallet handles `STEEM` assets, as well as `steem-state` assets like `dlux Open Token` and `Steem Monsters`
+Our wallet handles `STEEM` assets, as well as `steem-state` assets like `dlux Open Token`
 
 ### Unified Asset View
 See all your assets in one place:
