@@ -15,4 +15,12 @@
   </body>
 </html>
 ```
+
+To use barcodes for AR experiences
+```html
+<a-marker barcode="35">
+  <a-box position='0 0.5 0' material='color: black;'></a-box>
+</a-marker>
+```
+
 [Next: AR Marker-Less](https://github.com/dluxio/dluxio/wiki/AR-Marker-Less)
