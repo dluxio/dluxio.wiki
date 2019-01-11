@@ -2,19 +2,23 @@ Create models in Blender or other tools. Download them from poly.google.com or o
 
 All models should be .OBJ or .glTF.
 
-Objects can use .MTL for texture files
-
+Objects can use .MTL for texture files as well as A-Frame's `material` component
+>Example 1
 ```html
  <a-assets>
-    <a-asset-item id="obj" src="url..."></a-asset-item>
-    <a-asset-item id="mtl" src="url..."></a-asset-item>
+    <a-asset-item id="window-obj" src="url..."></a-asset-item>
+    <a-asset-item id="window-mtl" src="url..."></a-asset-item>
  </a-assets>
 
- <a-obj-model src="#obj" mtl="#mtl"></a-obj-model>
+ <a-obj-model src="#window-obj" mtl="#window-mtl" material="transparent: true"></a-obj-model>
 ```
-Or use the A-Frame `material` component
+>Example 2
 ```html
-<a-entity obj-model="obj:#tree" material="shader: flat; color: green"></a-obj-model>
+ <a-assets>
+    <a-asset-item id="tree" src="url..."></a-asset-item>
+ </a-assets>
+
+ <a-entity obj-model="obj:#tree" material="shader: flat; color: green; visible: false"></a-obj-model>
 ```
 
 glTF can use .MTL for texture files.
