@@ -13,7 +13,7 @@
     - [Audio](https://github.com/dluxio/dluxio/wiki/Audio)
     - [Text](https://github.com/dluxio/dluxio/wiki/Text)
     - [Shapes](https://github.com/dluxio/dluxio/wiki/Shapes)
-    - [Models+Textures](https://github.com/dluxio/dluxio/wiki/Models+Textures)
+    - [Models+Textures](https://github.com/dluxio/dluxio/wiki/Models-&-Textures)
   - [Components](https://github.com/dluxio/dluxio/wiki/XR-Components)
     - [Environment](https://github.com/dluxio/dluxio/wiki/Environment)
     - [Collisions](https://github.com/dluxio/dluxio/wiki/Collisions)
