@@ -3,9 +3,8 @@ Our wallet handles `STEEM` assets, as well as `steem-state` assets like `dlux Op
 
 ### Unified Asset View
 See all your assets in one place:
-* Crypto Assets
-* Non Fungible Tokens
-* Smart Contracts
+* Cryptocurrency Tokens
+* Smart Contract Non Fungible Tokens
 
 Authenticated users can perform:
 * Asset Transfers
