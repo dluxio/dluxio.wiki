@@ -18,6 +18,9 @@
 
 To use barcodes for AR experiences
 ```html
+<a-scene embedded arjs="fuse: false; debugUIEnabled: false; detectionMode: mono_and_matrix; matrixCodeType: 3x3;">
+```
+```html
 <a-marker type="barcode" value="35">
   <a-box position='0 0.5 0' material='color: black;'></a-box>
 </a-marker>
