@@ -23,4 +23,6 @@ To use barcodes for AR experiences
 </a-marker>
 ```
 
+Here is a [list of all 64 barcodes](https://github.com/artoolkit/artoolkit5/tree/master/doc/patterns/Matrix%20code%203x3%20(72dpi)) in .png
+
 [Next: AR Marker-Less](https://github.com/dluxio/dluxio/wiki/AR-Marker-Less)
