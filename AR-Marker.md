@@ -28,11 +28,4 @@ To use barcodes for AR experiences
 
 Here is a [list of all 64 barcodes](https://github.com/artoolkit/artoolkit5/tree/master/doc/patterns/Matrix%20code%203x3%20(72dpi)) in .png
 
-
-https://aframe.io/docs/0.8.0/introduction/models.html
-
-https://aframe.io/docs/0.8.0/components/gltf-model.html
-
-https://blog.theodo.fr/2018/09/build-first-ar-web-app-less-10mn/
-
 [Next: AR Marker-Less](https://github.com/dluxio/dluxio/wiki/AR-Marker-Less)
