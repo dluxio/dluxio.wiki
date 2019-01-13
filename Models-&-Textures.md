@@ -1,12 +1,12 @@
 Create models in Blender or other tools. Download them from poly.google.com or other services.
 
 A-Frame recommends glTF, and supports the following:
-* glTF .gltf or .glb https://aframe.io/docs/0.8.0/components/gltf-model.html
-* Object .obj https://aframe.io/docs/0.8.0/components/obj-model.html
-* Collada .dae https://aframe.io/docs/0.8.0/components/collada-model.html
+* glTF `.gltf` or `.glb` https://aframe.io/docs/0.8.0/components/gltf-model.html
+* Object `.obj` https://aframe.io/docs/0.8.0/components/obj-model.html
+* Collada `.dae` https://aframe.io/docs/0.8.0/components/collada-model.html
 
 A-Frame Extras includes additional THREE.js loaders which you may try to varying success:
-* Filmbox .fbx via Extras https://github.com/donmccurdy/aframe-extras/tree/master/src/loaders
+* Filmbox `.fbx`  https://github.com/donmccurdy/aframe-extras/tree/master/src/loaders
 
 OBJ
 -------------
