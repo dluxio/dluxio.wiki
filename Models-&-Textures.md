@@ -1,6 +1,10 @@
 Create models in Blender or other tools. Download them from poly.google.com or other services.
 
-A-Frame supports .OBJ and .glTF animated models.
+A-Frame recommends glTF, supporting the following:
+* glTF .gltf or .glb https://aframe.io/docs/0.8.0/components/gltf-model.html
+* Object .obj https://aframe.io/docs/0.8.0/components/obj-model.html
+* Collada .dae https://aframe.io/docs/0.8.0/components/collada-model.html
+* Filmbox .fbx via Extras https://github.com/donmccurdy/aframe-extras/tree/master/src/loaders
 
 OBJ
 -------------
@@ -37,6 +41,10 @@ Texture files for both OBJ and glTF should be .jpg or .png with a resolution pow
 * 512x512
 * 2048x512
 * 2x2 pairs tend to be most optimal.
+
+Animation
+
+https://github.com/donmccurdy/aframe-extras/tree/master/src/loaders#animation
 
 Upload to GlobalUpload.io
 --------------
