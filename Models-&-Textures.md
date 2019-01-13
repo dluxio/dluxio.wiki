@@ -1,8 +1,8 @@
 Create models in Blender or other tools. Download them from poly.google.com or other services.
 
-All models should be .OBJ or .glTF ([GitHub Source]((https://github.com/KhronosGroup/glTF-Sample-Models)).
+All models should be .OBJ or .glTF ([GitHub Source](https://github.com/KhronosGroup/glTF-Sample-Models)).
 
-Objects can use .MTL for texture files as well as A-Frame's `material` component
+Objects can use .MTL and texture files as well as A-Frame's `material` component
 >Example 1
 ```html
  <a-assets>
@@ -21,9 +21,9 @@ Objects can use .MTL for texture files as well as A-Frame's `material` component
  <a-entity obj-model="obj:#tree" material="shader: flat; color: green; visible: false"></a-obj-model>
 ```
 
-glTF can use .MTL for texture files.
+glTF contains a .bin and can use texture files.
 
-Texture files should be .jpg or .png and the resolution should be power of 2.
+Texture files for both OBJ and glTF should be .jpg or .png with a resolution power of 2. This means the following are okay: 1024x1024, 1024x2048, 512x512, 2048x512, though 2x2 pairs tend to be most optimal.
 
 Learn about glTF: [https://aframe.io/docs/0.8.0/components/gltf-model.html](https://aframe.io/docs/0.8.0/components/gltf-model.html)
 
