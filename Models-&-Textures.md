@@ -1,6 +1,6 @@
 Create models in Blender or other tools. Download them from poly.google.com or other services.
 
-All models should be .OBJ or .glTF.
+All models should be .OBJ or .glTF ([GitHub Source]((https://github.com/KhronosGroup/glTF-Sample-Models)).
 
 Objects can use .MTL for texture files as well as A-Frame's `material` component
 >Example 1
@@ -25,6 +25,10 @@ glTF can use .MTL for texture files.
 
 Texture files should be .jpg or .png and the resolution should be power of 2.
 
+Learn about glTF: [https://aframe.io/docs/0.8.0/components/gltf-model.html](https://aframe.io/docs/0.8.0/components/gltf-model.html)
+
+Upload
+--------------
 To upload a model, change the extension to .txt and upload it to globalupload.io via the IPFS assets button in the dlux IDE.
 
 Add the hash to the asset manager.
