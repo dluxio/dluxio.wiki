@@ -1,1 +1,0 @@
-The dlux token architecture is unique in that it uses web workers listening to every STEEM transaction via DSTEEM.
