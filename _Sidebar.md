@@ -26,7 +26,7 @@
     - [UI Overlay](https://github.com/dluxio/dluxio/wiki/UI-Overlay)
 * [Web2D](https://github.com/dluxio/dluxio/wiki/2D-dApps)
 * [Blockchain Infrastructure](https://github.com/dluxio/dluxio/wiki/Blockchain-Infrastructure)
-  - [dlux Wallet](https://github.com/dluxio/dluxio/wiki/Crypto-Wallet)
+  - [dlux Wallet](https://github.com/dluxio/dluxio/wiki/dlux-Wallet)
     - [dlux Token](https://github.com/dluxio/dluxio/wiki/dlux-Token)
     - [dlux NFT](https://github.com/dluxio/dluxio/wiki/dlux-NFT)
     - [STEEM](https://github.com/dluxio/dluxio/wiki/STEEM)
