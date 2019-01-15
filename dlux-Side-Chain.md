@@ -1,22 +1,14 @@
-The dlux side chain is comprised of several nodes running the same token software that determine their state from only signed transactions on the steem blockchain. Togethether these nodes communicate through steem and perform complex tasks. Forming a distributed trusted third party for open ended transactions, multiparty contracts, and multi step processes. These node will arrive at consensus and maintain sharding information for each node.
+The dlux side chain is comprised of several nodes running the same token software that determine their state from only signed transactions on the steem blockchain. Together these nodes communicate through steem and perform complex tasks. Forming a distributed trusted third party for open ended transactions, multiparty contracts, and multi step processes. These node will arrive at consensus and maintain sharding information for each node.
 
-### Oracle Node Framework
+### DLUX Node Framework
 1. State Nodes maintain state in RAM
 2. Every 100 blocks, a state file is posted to IPFS
 3. Each node then queries the API of each node to see what file was posted and broadcasts agreements so a deterministic state can be calculated using the blockchain as a gossip protocol.
 4. off-chain services now have deterministic consensus that can be rewarded via PoB.
 
-Finally we have a way to verify something is done off chain. This means we can incentivize people to build decentralized infrastructure.
-
-Arrive at a consensus of real world things in a deterministic way on blockchain.
-
-Each STEEM account can run one IPFS Node, one State Node, and one Relay Node.
-
 
 ### Decentralized Mesh Network
 Each node queries every other node to make sure there is consensus to verify the non-reversible block every 100 blocks that issues block rewards, which are determined by the bid rate (cost of running a node) determined by the users running nodes, and the users querying 
-
-All nodes are ranked on their performance: including latency, demand, accuracy, uptime, and usage.
 
 An average of the top 20 nodes in each category sets the bid rate (price per unity). 
 
