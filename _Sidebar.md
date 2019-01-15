@@ -33,7 +33,7 @@
   - [Witness Node](https://github.com/dluxio/dluxio/wiki/Witness-Node)
 * [dlux Side Chain](https://github.com/dluxio/dluxio/wiki/dlux-Side-Chain)
   - [Decentralized Exchange](https://github.com/dluxio/dluxio/wiki/Decentralized-Exchange)
-  - [dlux State](https://github.com/dluxio/dluxio/wiki/dlux-State)
+  - [dlux Nodes](https://github.com/dluxio/dluxio/wiki/dlux-Nodes)
   - [Encrypted Relay](https://github.com/dluxio/dluxio/wiki/Encrypted-Relay)
   - [IPFS Gateway](https://github.com/dluxio/dluxio/wiki/IPFS-Gateway)
   - [Open Market](https://github.com/dluxio/dluxio/wiki/Open-Market)
