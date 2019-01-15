@@ -2,7 +2,7 @@
 Upload assets to IPFS from dlux.
 
 ## IPFS Pinning
-dlux pins content that is uploaded to IPFS.
+dlux pins content that is uploaded to IPFS and .
 
 Others are encouraged to build competing pinning services and bid in [Open Markets](https://github.com/dluxio/dluxio/wiki/Open-Markets).
 
