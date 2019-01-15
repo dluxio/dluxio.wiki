@@ -18,7 +18,9 @@ Want dlux tokens? send STEEM to @robotolux
 * the reward pool pays for the node and incentivizes other nodes
 * the more nodes, the stronger the network gets
 
-### At 5% APY inflation, every 100 STEEM blocks adds 47.5 dlux to the pool
+### At ~5% APY inflation
+
+Every 100 blocks 1 DLUX token is minted for every 2100000 DLUX in existence. 
 
 The reward pool is used to incentivize others to run `steem-state` nodes to verify integrity and that we're running our code fairly and correctly, provable through the hash. The 20 fastest verification responses earn rewards.
 
