@@ -24,7 +24,7 @@
     - [AR Marker](https://github.com/dluxio/dluxio/wiki/AR-Marker)
     - [AR Marker-Less](https://github.com/dluxio/dluxio/wiki/AR-Marker-Less)
     - [UI Overlay](https://github.com/dluxio/dluxio/wiki/UI-Overlay)
-  -  [Workflow](https://github.com/dluxio/dluxio/wiki/Workflow)
+  - [Workflow](https://github.com/dluxio/dluxio/wiki/Workflow)
     - [Sketchup](https://github.com/dluxio/dluxio/wiki/Sketchup)
     - [Blender](https://github.com/dluxio/dluxio/wiki/Blender)
 * [Web2D](https://github.com/dluxio/dluxio/wiki/2D-dApps)
