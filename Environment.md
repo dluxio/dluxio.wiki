@@ -7,7 +7,7 @@ Environment is a powerful component that allows you to quickly build out landsca
 
 In a dlux A-Frame scene:
 
-1. Open the inspector: `ctl-alt-i`
+1. Open the inspector by pressing `ctl-alt-i`
 2. Select the "env" entity in the left side-bar.
 
 ![Select a-entity env](https://ipfs.io/ipfs/QmPLH8q7Vvjjo7vD5KEcfGSAUefHaVc9MYfF27fsQCfJ9W)
