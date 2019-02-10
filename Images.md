@@ -1,8 +1,13 @@
-360 Images can be captured from inside an A-Frame scene by pressing 
+# Images for STEEM and dlux posts.
+Posting through dlux includes both traditional 16x9 rectangular images for all front ends, and 360 equirectangular images for portal preview images in VR on dlux.
 
-360 images can be uploaded via globalupload.io or other means to return a hash.
+## Capture Images
+1. 16x9 Images can be captured inside an A-Frame scene by pressing `ctl-alt-s`
+2. 360 Images can be captured inside an A-Frame scene by pressing `ctl-alt-shift-s`
 
-Link the image to the hash in the asset manager
+## Upload Images
+1. Drag and drop your images onto the IPFS uploader
+2. Link the image to the hash in the asset manager
 
 Traditional images can be used inside your projects. One thing to note is the engine prefers them in power of 2.
 
