@@ -1,3 +1,8 @@
+# Setup an Environment
+In a dlux A-Frame scene, open the inspector and select the "env" entity in the left side-bar.
+
+It will open in the right side-bar, where you can change between presets, and set the scene dressing, floor appearance, colors, sky type, and lighting.
+
 ### Built In
 Environment is built in to dlux boiler plates, select a preset and modify this line:
 ```html
