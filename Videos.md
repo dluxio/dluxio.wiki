@@ -1,6 +1,6 @@
 ## Streaming Video Options
 
-At the moment, video can be streamed from any platform supporting 3rd party players, such as Vimeo Pro, vimm.tv, and d.tube
+At the moment, video can be streamed from any platform supporting 3rd party players, such as Vimeo Pro or d.tube
 
 ## Load Video Assets
 All videos should be loaded via the asset manager denoted <a-assets>.
