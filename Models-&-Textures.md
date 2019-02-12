@@ -8,6 +8,10 @@ A-Frame recommends glTF, and supports the following:
 A-Frame Extras includes additional THREE.js loaders which you may try to varying success:
 * Filmbox `.fbx`  https://github.com/donmccurdy/aframe-extras/tree/master/src/loaders
 
+Convert your glTF to glb here: https://glb-packer.glitch.me
+
+View your model here: https://sandbox.babylonjs.com/
+
 OBJ
 -------------
 Objects can use .MTL to define their material, including texture files. They may also use A-Frame's `material` component.
