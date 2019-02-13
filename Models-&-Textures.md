@@ -1,5 +1,7 @@
 Create models in Blender or other tools. Download them from poly.google.com or other services.
 
+Online model converter: [https://blackthread.io/gltf-converter/](https://blackthread.io/gltf-converter/)
+
 A-Frame recommends glTF, and supports the following:
 * glTF `.gltf` or `.glb` https://aframe.io/docs/0.8.0/components/gltf-model.html
 * Object `.obj` https://aframe.io/docs/0.8.0/components/obj-model.html
