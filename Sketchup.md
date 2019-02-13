@@ -4,7 +4,7 @@ Use Sketchup for Free! Download Sketchup 2017 Make [here](https://www.sketchup.c
 
 **Note we recommend 2017 Make as a free option because it has access to Sketchup's Extension Warehouse, allowing you to install the [glTF Export](https://extensions.sketchup.com/en/content/gltf-exporter) extension (free) to make embedded glTF models. The basic online modeler (free) does not export 3D models, you must purchase Shop or Pro to access the advanced online modeler for that functionality.*
 
-Once you finish your model, use the glTF Export extension to create a glTF model. Change the extension to .txt if uploading to IPFS.
+Once you finish your model, use the glTF Export extension to create an embedded `.gltf` file.
 
 If you intend to use a nav-mesh (recommended for good performance), a good workflow is to duplicate the project, and delete everything except the floor, or a simplified geometry of the floor. Export that out as a glTF (no textures, color only) as well.
 
