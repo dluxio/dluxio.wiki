@@ -1,3 +1,5 @@
+Glitch is a collaborative development environment, that allows users to quickly remix and modify apps. We've built on top of this to offer drag-and-drop asset upload, code modification, and Steem publishing.
+
 **We recommend creating a Glitch account so you can keep track of all your apps and collaborate easily.**
 
 1. Under your `User options` turn off `Refresh App on Changes` and turn on `Wrap Text`
