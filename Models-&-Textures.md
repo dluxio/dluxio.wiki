@@ -9,11 +9,11 @@ glTF is the rising star of 3D asset distribution viewing. In comparison to the o
 
 ## Models can be created or downloaded in glTF:
 
-* Sketchup Make 2017 + glTF Exporter is free and great for architecture
-* Blender 2.8 (beta) is a free, open-source, professional 3D modeling program with glTF export
-* Blender 2.79 + [glTF Exporter](https://github.com/KhronosGroup/glTF-Blender-IO) if you're not on 2.8 (beta)
-* [Sketchfab.com](https://sketchfab.com/models?features=downloadable&sort_by=-likeCount) has thousands of free MIT license models auto-converted to glTF
-* poly.google.com also has some downloadable models in glTF
+* [Sketchup Make 2017](https://www.sketchup.com/download/make) + [glTF Exporter](https://extensions.sketchup.com/en/content/gltf-exporter) is free and great for architecture
+* [Blender 2.8 (beta)](https://www.blender.org/2-8/) is a free, open-source, professional 3D modeling program with glTF export
+* [Blender 2.79](https://www.blender.org/download/) + [glTF Exporter](https://github.com/KhronosGroup/glTF-Blender-IO) if you're not on 2.8 (beta)
+* [Sketchfab](https://sketchfab.com/models?features=downloadable&sort_by=-likeCount) has thousands of free MIT license models auto-converted to glTF
+* [Google Poly](https://poly.google.com/) also has some free downloadable models in glTF
 
 If the model you want isn't available in glTF, try this converter: [https://blackthread.io/gltf-converter/](https://blackthread.io/gltf-converter/)
 
