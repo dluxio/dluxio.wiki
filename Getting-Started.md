@@ -16,4 +16,14 @@ Our AR project on Glitch comes pre-configured for you to start using a marker to
 
 Make sure to create a Glitch account so you can keep track of your apps. And take take some time to learn about how we've setup our IDE on Glitch to make it as easy as possible for you to start creating!
 
+#### If you need to edit the Steem post that contains your dApp, such as update the preview images or html, follow these steps:
+* Ensure you are logged in as the owner of the dApp(the username that posted it)
+* Navigate to your dapp on dlux.io or localhost
+* `/dlux/@username/permLink` in the address bar needs to be changed to `/post/edit/@username/permLink`
+  * Now you have the screen to change the metadata that is the ipfs reference to your app. As well as the title and blog post. 
+
+Press Submit at the bottom and your steempost will be updated. This action takes Resource Credits.
+
+[Next: Assets](https://github.com/dluxio/dluxio/wiki/Assets)
+
 [Next: dlux IDE](https://github.com/dluxio/dluxio/wiki/dlux-IDE)
