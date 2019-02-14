@@ -23,6 +23,13 @@ Make sure to create a Glitch account so you can keep track of your apps. And tak
   * Now you have the screen to change the metadata that is the ipfs reference to your app. As well as the title and blog post. 
 
 Press Submit at the bottom and your steempost will be updated. This action takes Resource Credits.
+Once you're happy with how your app is working, you need to generate the preview so others know what they're clicking on.
+
+For the blog, you need a traditional preview image, and for the portal inside dlux that goes to your experience, you need a 360 preview image.
+
+1. Take a 16x9 traditional photo for the Steem blog entry by pressing **Ctl-Alt-S**
+
+2. Take a 360 photo for the portal preview by pressing **Ctl-Alt-Shift-S**
 
 [Next: Assets](https://github.com/dluxio/dluxio/wiki/Assets)
 
