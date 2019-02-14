@@ -1,4 +1,4 @@
-* [Welcome](https://github.com/dluxio/dluxio/wiki)
+* [Home](https://github.com/dluxio/dluxio/wiki)
 * [Getting Started](https://github.com/dluxio/dluxio/wiki/Getting-Started)
 * [WebXR](https://github.com/dluxio/dluxio/wiki/WebXR)
   - [Assets](https://github.com/dluxio/dluxio/wiki/Assets)
