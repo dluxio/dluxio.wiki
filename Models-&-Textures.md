@@ -20,16 +20,18 @@ If the model you want isn't available in glTF, try this converter: [https://blac
 ## glTF Overview:
 Your model should be under 3MB, and can include textures in power of 2 (1024x512). Animations are supported with `animation-mixer`.
 
-1. Export or download your model as a glTF 2.0:
+### 1. Export or download your model as a glTF 2.0:
   * unpacked `.glTF .bin .png .jpg`
   * embedded `.glTF`
   * binary `.glb`
-2. Click `Add 3D Model` in the dlux Builder
+### 2. Click `Add 3D Model` in the dlux Builder
   - [ ] Convert png to jpg (beta)
   - [ ] KHR Unlit option (see below)
   - [X] Pin to IPFS for 6 months (100MB limit)
-3. Drag and drop your files
-Open the logs to see progress and confirmation of your asset being converted to a binary glTF (if not already in `.glb` format). Once your asset is uploaded to IPFS, it will be inserted into A-Frame's asset manager, and placed in your scene at the origin. Your window will refresh with the updated changes.
+### 3. Drag and drop your files
+  - Open the logs if you want to see progress and confirmation of your asset being converted to a binary glTF (if not already in `.glb` format)
+  - Once your asset is uploaded to IPFS, it will be inserted into A-Frame's asset manager, and placed in your scene at the origin
+  - Your window will refresh with the updated changes
 
 Now you can use the inspector to place your model where you'd like and save the changes back to your scene.
 
