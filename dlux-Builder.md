@@ -13,7 +13,7 @@ Build URL: dlux-vr.glitch.me/build.html
 ```
 Remixing it will produce a new, random project-name. Start by remixing the dlux-vr boilerplate above, or any other project posted to dlux.
 
-### Remix dlux experience on Glitch
+### Remix a dlux experience on Glitch
 1. Click `Remix to edit 🎤` 
 2. Click `Show Live 🕶`
 3. Click onto the experience to activate it
