@@ -24,7 +24,7 @@ Deploy your next game, video, or experience at no cost with no programming exper
 
 Our VR project on Glitch comes setup with player controls and detection for desktop, mobile, and HMD to customize the experience the right way. It also has built in STEEM integration, so when you're ready you can post straight to the Steem blockchain to earn rewards from upvotes.
 
-  * **Remix the VR boilerplate here:** [https://glitch.com/edit/#!/remix/cheerful-suggestion](https://glitch.com/edit/#!/remix/cheerful-suggestion)
+  * **Remix the VR boilerplate here:** [https://glitch.com/edit/#!/remix/dlux-vr](https://glitch.com/edit/#!/remix/dlux-vr)
 
 Our AR project on Glitch comes pre-configured for you to start using a marker to instantly have a dApp for real world interactions for art, point of sale, tipping, or voting. It is also fully integrated with STEEM, enabling wallet transactions, reputation, and custom JSON contracts.
 
