@@ -43,3 +43,19 @@ Remixing it will produce a new, random project-name. Start by remixing the dlux-
   * On the right you have a running version of your app. Changes made to the code on the left are not shown on the right until you click the `Refresh App` button at the top.
 
   * At the bottom is the browsers web inspector.
+
+#### If you need to edit the Steem post that contains your dApp, such as update the preview images or html, follow these steps:
+* Ensure you are logged in as the owner of the dApp(the username that posted it)
+* Navigate to your dapp on dlux.io or localhost
+* `/dlux/@username/permLink` in the address bar needs to be changed to `/post/edit/@username/permLink`
+  * Now you have the screen to change the metadata that is the ipfs reference to your app. As well as the title and blog post. 
+
+Press Submit at the bottom and your steempost will be updated. This action takes Resource Credits.
+Once you're happy with how your app is working, you need to generate the preview so others know what they're clicking on.
+
+For the blog, you need a traditional preview image, and for the portal inside dlux that goes to your experience, you need a 360 preview image.
+
+1. Take a 16x9 traditional photo for the Steem blog entry by pressing **Ctl-Alt-S**
+
+2. Take a 360 photo for the portal preview by pressing **Ctl-Alt-Shift-S**
+
