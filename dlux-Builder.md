@@ -59,3 +59,4 @@ For the blog, you need a traditional preview image, and for the portal inside dl
 
 2. Take a 360 photo for the portal preview by pressing **Ctl-Alt-Shift-S**
 
+[Next: A-Frame Inspector](https://github.com/dluxio/dluxio/wiki/A-Frame-Inspector)
