@@ -1,30 +1,26 @@
-dlux Builder is integrated with Glitch, so remixing, prototyping, and publishing is incredibly easy for anyone.
+# dlux Builder is integrated with Glitch for free & easy remixing, prototyping, and publishing.
 
 Glitch is a collaborative development environment that allows users to quickly duplicate and modify apps. We've built on top of this to offer a social XR boilerplate with drag-and-drop asset upload and Steem publishing.
 
 **We recommend creating a Glitch account so you can keep track of all your apps and collaborate easily.**
 
-The dlux Builder is accessible on Glitch at the URL
+The dlux vr boilerplate is accessible on Glitch here: 
 
 ```
 App URL: dlux-vr.glitch.me
 
 Build URL: dlux-vr.glitch.me/build.html
 ```
-Remixing it will produce a new, random project-name.
+Remixing it will produce a new, random project-name. Start by remixing the dlux-vr boilerplate above, or any other project posted to dlux.
 
-## Remix dlux dApps
-Start by remixing the dlux-vr boilerplate above, or any other project posted to dlux.
-
-## Enter the dlux Glitch Builder
-### Remix a dlux experience on Glitch
+### Remix dlux experience on Glitch
 1. Click `Remix to edit 🎤` 
 2. Click `Show Live 🕶`
 3. Click onto the experience to activate it
 4. Press `ctl + alt + i` to open the inspector
 5. Click the rocket button 🚀
 
-### Open dlux Glitch Builder behind any dlux experience
+### Remix any experience on dlux
 1. Open an XR post on dlux
 2. Click onto the experience to activate it
 3. Press `ctl + alt + i` to open the inspector
