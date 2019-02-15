@@ -1,6 +1,6 @@
 * [Getting Started](https://github.com/dluxio/dluxio/wiki)
   - [A-Frame Inspector](https://github.com/dluxio/dluxio/wiki/A-Frame-Inspector)
-  - [dlux Glitch Builder](https://github.com/dluxio/dluxio/wiki/dlux-Glitch-Builder)
+  - [dlux Builder](https://github.com/dluxio/dluxio/wiki/dlux-Builder)
 * [WebXR](https://github.com/dluxio/dluxio/wiki/WebXR)
   - [Assets](https://github.com/dluxio/dluxio/wiki/Assets)
     - [Images](https://github.com/dluxio/dluxio/wiki/Images)
