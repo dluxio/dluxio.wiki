@@ -11,3 +11,5 @@ In the future, the **WebXR Device API** [Source](https://github.com/immersive-we
 Use assets like 3D glTF models, images, video streams, audio files, and anything else you can image. Extend what's possible by coding components with standard web languages like JavaScript.
 
 With WebXR, anything you can imagine, you can build.
+
+[Next: Assets](https://github.com/dluxio/dluxio/wiki/Assets)
