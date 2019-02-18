@@ -1,5 +1,35 @@
 # dlux Builder is integrated with Glitch for free & easy remixing, prototyping, and publishing.
 
+## Add 3D Model
+Models must be in glTF format (unpacked `.gltf`, embedded `.gltf`, binary `.glb`)
+
+Use [https://blackthread.io/gltf-converter/](https://blackthread.io/gltf-converter/) to convert other formats to glTF.
+
+1. Click `Add 3D Model`
+2. Set your options
+3. Drag-and-drop all required files
+
+
+
+## Add Images
+Max photo resolution is 4096px, and must be in power of 2, such as 512x512px, or 1024x512px (`.png` or `.jpg`)
+
+1. Click `Add Images`
+2. Set your options
+3. Drag and drop photos (no limit)
+
+If `[X] Add to scene` is checked, the photos dropped in will be applied to box geometry and inserted into your scene. You can then use the inspector to place the photos in your scene.
+
+## Description
+Posting to Steem requires a Title, Body, and Tags. This allows your experience to be discovered and enjoyed by others on the network. Get a Steem Account.
+
+## Views
+We offer the following views:
+- Glitch: modify the code in each file of your experience
+- dlux Builder: adds a toolbar to the Glitch view
+- Asset Upload: Drag-&-Drop asset well
+- App View: Live build of your app
+
 Glitch is a collaborative development environment that allows users to quickly duplicate and modify apps. We've built on top of this to offer a social XR boilerplate with drag-and-drop asset upload and Steem publishing.
 
 **We recommend creating a Glitch account so you can keep track of all your apps and collaborate easily.**
