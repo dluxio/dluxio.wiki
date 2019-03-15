@@ -8,9 +8,7 @@ Define each asset item within the assets tags. Crossorigin anonymous is helpful 
 <a-scene>
 
   <a-assets>
-
     <a-asset-item id=“myAsset” src=“url.goes.here” crossorigin=“anonymous”></a-asset-item>
-
   </a-assets>
 
   <a-entity id=“myEntity” scr=“#myAsset”></a-entity>
