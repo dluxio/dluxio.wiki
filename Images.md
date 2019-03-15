@@ -22,4 +22,4 @@ Scale your image using Photoshop or something similar.
 
 Ex. scale image_1.6.jpg to 1024x512px
 
-[Next: Video](https://github.com/dluxio/dluxio/wiki/Video)
+[Next: Text](https://github.com/dluxio/dluxio/wiki/Text)
