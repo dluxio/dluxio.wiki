@@ -13,3 +13,5 @@ You can use traditional 16x9 or 360 videos.
 
 Create an entity with the appropriate geometry (plane, box, sphere) and set its src="#myVideo"
 
+[Next: XR Components](https://github.com/dluxio/dluxio/wiki/XR-Components)
+
