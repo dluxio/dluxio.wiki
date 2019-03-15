@@ -9,7 +9,7 @@
     - [Shapes](https://github.com/dluxio/dluxio/wiki/Shapes)
     - [Audio](https://github.com/dluxio/dluxio/wiki/Audio)
     - [Video](https://github.com/dluxio/dluxio/wiki/Video)
-  - [Components](https://github.com/dluxio/dluxio/wiki/XR-Components)
+  - [XR Components](https://github.com/dluxio/dluxio/wiki/XR-Components)
     - [Environment](https://github.com/dluxio/dluxio/wiki/Environment)
     - [Collisions](https://github.com/dluxio/dluxio/wiki/Collisions)
     - [Physics](https://github.com/dluxio/dluxio/wiki/Physics)
