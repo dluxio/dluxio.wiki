@@ -13,4 +13,4 @@ You can use traditional 16x9 or 360 videos.
 
 Create an entity with the appropriate geometry (plane, box, sphere) and set its src="#myVideo"
 
-[Next: Models & Textures](https://github.com/dluxio/dluxio/wiki/Models-&-Textures)
+[Next: 3D Models](https://github.com/dluxio/dluxio/wiki/3D-Models)
