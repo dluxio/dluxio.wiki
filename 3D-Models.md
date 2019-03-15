@@ -173,4 +173,5 @@ https://github.com/donmccurdy/aframe-extras/tree/master/src/loaders#animation
 
 [glTF loader example](https://threejs.org/examples/#webgl_loader_gltf)
 
-[Next: Audio](https://github.com/dluxio/dluxio/wiki/Audio)
+
+[Next: Images](https://github.com/dluxio/dluxio/wiki/Images)
