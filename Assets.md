@@ -18,5 +18,3 @@ The asset manager should come before the rest of the scene.
 </a-scene>
 ```
 Learn about individual assets and geometries they can be applied to in the following pages.
-
-[Next: Images](https://github.com/dluxio/dluxio/wiki/Images)
