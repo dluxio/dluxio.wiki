@@ -1,15 +1,22 @@
 Assets are what your scene is built out of. They can take many forms, and we're going to cover the basics of using them on dlux.
 
-The asset manager is a good place to load all your assets as it doesn't prevent the rest of the page from loading.
+The asset manager is a robust system for loading your assets without slowing the rest of the page during load.
 
-The asset manager looks like this:
+Define each asset item within the assets tags. Crossorigin anonymous is helpful to prevent CORS errors. Give your item an id so you can reference it in your scene.
 
-<a-assets>
-<a-asset-item id=“item” src=“url.goes.here” crossorigin=“anonymous”></a-asset-item>
-</a-assets>
+```
+<a-scene>
+  <a-assets>
+    <a-asset-item id=“myAsset” src=“url.goes.here” crossorigin=“anonymous”></a-asset-item>
+  </a-assets>
+```
 
-Which handles loading. Use your assets in your scene by referencing their id:
+The asset manager should come before the rest of the scene.
 
-<a-entity id=“thing” scr=“#item”></a-entity>
+```
+<a-entity id=“myEntity” scr=“#myAsset”></a-entity>
+</a-scene>
+```
+Learn about individual assets and geometries they can be applied to in the following pages.
 
 [Next: Images](https://github.com/dluxio/dluxio/wiki/Images)
