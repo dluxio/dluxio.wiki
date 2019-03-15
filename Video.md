@@ -2,13 +2,15 @@
 
 At the moment, video can be streamed from any platform supporting 3rd party players, such as Vimeo Pro or d.tube
 
+Upload your video to d.tube, then
+
 ## Load Video Assets
-All videos should be loaded via the asset manager denoted <a-assets>.
+All videos should be loaded via the asset manager denoted <a-assets>
 
-Load traditional 16x9 video onto <a-plane> and place it in your scene: on a wall, as a jumbo-tron, or flying in space.
+```<a-asset-item id="myVideo" src="d.tube/ipfsHash" crossorigin="anonymous"></a-asset-item>```
 
+You can use traditional 16x9 or 360 videos.
 
-
-Link the hash in the asset manager.
+Create an entity with the appropriate geometry (plane, box, sphere) and set its src="#myVideo"
 
 [Next: Models & Textures](https://github.com/dluxio/dluxio/wiki/Models-&-Textures)
