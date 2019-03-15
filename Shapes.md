@@ -1,3 +1,3 @@
-Make anything else out of shapes
+Make anything else out of shape geometries.
 
-[Next: Text](https://github.com/dluxio/dluxio/wiki/Text)
+[Next: Audio](https://github.com/dluxio/dluxio/wiki/Audio)
