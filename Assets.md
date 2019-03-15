@@ -13,6 +13,8 @@ Define each asset item within the assets tags. Crossorigin anonymous is helpful 
 
 The asset manager should come before the rest of the scene.
 
+[Next: 3D Models](https://github.com/dluxio/dluxio/wiki/3D-Models)
+
 ```
 <a-entity id=“myEntity” scr=“#myAsset”></a-entity>
 </a-scene>
