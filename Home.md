@@ -26,9 +26,6 @@ Our VR Builder on Glitch comes preconfigured for maximum compatibility, has drag
 
   * **Remix the VR Builder here:** [https://glitch.com/edit/#!/remix/dlux-vr](https://glitch.com/edit/#!/remix/dlux-vr)
 
-Our AR project on Glitch comes pre-configured for you to start using a marker to instantly have a dApp for real world interactions for art, point of sale, tipping, or voting. It is also fully integrated with STEEM, enabling wallet transactions, reputation, and custom JSON contracts.
-
-  * **Remix the AR boilerplate here:** [https://glitch.com/edit/#!/remix/pollen-gem](https://glitch.com/edit/#!/remix/pollen-gem)
 
 Once you remix one of our boilerplate projects on Glitch, be sure to create an account so your apps get saved and you can find them again later. Then, take a moment to familiarize yourself and setup the dlux Builder so you can start creating!
 
